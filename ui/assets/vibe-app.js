@@ -705,6 +705,30 @@ function bindEvents() {
   });
 }
 
+function syncTitlebarInteractiveRegions() {
+  if (typeof hana?.surface?.setInteractiveRegions !== 'function') return;
+  const selectors = ['#brand-reset', '.search-wrap', '#ai-read-btn', '#add-btn', '#fav-top-btn'];
+  const regions = [];
+  for (const sel of selectors) {
+    const el = document.querySelector(sel);
+    if (!el) continue;
+    const r = el.getBoundingClientRect();
+    if (r.width > 0 && r.height > 0) {
+      regions.push({
+        x: Math.round(r.left),
+        y: Math.round(r.top),
+        width: Math.round(r.width),
+        height: Math.round(r.height),
+      });
+    }
+  }
+  try {
+    hana.surface.setInteractiveRegions(regions);
+  } catch {
+    // Ignore on surfaces without titlebar support
+  }
+}
+
 async function boot() {
   document.documentElement.classList.add('hana-host');
   bindEvents();
@@ -712,8 +736,18 @@ async function boot() {
     if (hana.theme?.getSnapshot) applyThemeFromSnapshot(hana.theme.getSnapshot());
     if (hana.theme?.subscribe) hana.theme.subscribe(applyThemeFromSnapshot);
     await hana.ready();
+    syncTitlebarInteractiveRegions();
+    let resizeRaf = 0;
+    window.addEventListener('resize', () => {
+      if (resizeRaf) return;
+      resizeRaf = requestAnimationFrame(() => {
+        resizeRaf = 0;
+        syncTitlebarInteractiveRegions();
+      });
+    });
     const data = await apiJson('/data', { method: 'GET' });
     applyPayload(data);
+    requestAnimationFrame(syncTitlebarInteractiveRegions);
   } catch (err) {
     console.error('[vibe-glossary-hana] boot error:', err);
     const content = document.getElementById('content');
