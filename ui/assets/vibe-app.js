@@ -60,6 +60,7 @@ function filterByQuery(list) {
       ...(t.aliases || []),
       ...(t.tags || []),
       t.plain || '',
+      t.definition || '',
       t.scene || '',
       t.when || '',
     ]
@@ -348,22 +349,16 @@ function renderDrawer() {
       ${term.isCustom ? `<button class="btn btn-danger" data-drawer="delete-custom">删除</button>` : ''}
     </div>
 
-    ${
-      term.aliases && term.aliases.length
-        ? `<div class="drawer-block"><div class="blk-lbl">大白话别名</div><div class="alias-row">${term.aliases
-            .map((a) => `<span class="alias-pill">${escapeHtml(a)}</span>`)
-            .join('')}</div></div>`
-        : ''
-    }
-    <div class="drawer-block">
-      <div class="blk-lbl">一句话解释</div>
+    <div class="drawer-block ${term.definition ? 'plain-layer' : ''}">
+      <div class="blk-lbl">${term.definition ? '大白话' : '一句话解释'}</div>
       <p class="blk-text">${escapeHtml(term.plain || '')}</p>
     </div>
-    ${
-      term.when || term.scene
-        ? `<div class="drawer-block"><div class="blk-lbl">典型场景</div><p class="blk-text">${escapeHtml(term.when || term.scene)}</p></div>`
-        : ''
-    }
+    ${term.aliases?.length ? `<div class="drawer-block"><div class="blk-lbl">${term.definition ? '怎么搜' : '大白话别名'}</div><div class="alias-row">${term.aliases.map(a => `<span class="alias-pill">${escapeHtml(a)}</span>`).join('')}</div></div>` : ''}
+    ${term.definition ? `
+      <div class="drawer-block"><div class="blk-lbl">什么时候用</div><p class="blk-text">${escapeHtml(term.when || '')}</p></div>
+      <div class="drawer-block"><div class="blk-lbl">生活里的例子</div><p class="blk-text">${escapeHtml(term.scene || '')}</p></div>
+      <details class="drawer-block definition-layer"><summary class="blk-lbl">专业定义</summary><p class="blk-text">${escapeHtml(term.definition)}</p></details>
+    ` : (term.when || term.scene ? `<div class="drawer-block"><div class="blk-lbl">典型场景</div><p class="blk-text">${escapeHtml(term.when || term.scene)}</p></div>` : '')}
     ${
       term.prompt
         ? `<div class="drawer-block">
@@ -459,7 +454,7 @@ async function toggleFavorite(slug) {
 function buildSelectedPrompt(items) {
   const note = document.getElementById('basket-note')?.value?.trim() || '';
   const lines = items.map(
-    (t) => `- **${t.zh} (${t.en})**：${t.plain}${t.prompt ? `\n  参考写法：${t.prompt}` : ''}`
+    (t) => `- **${t.zh} (${t.en})**：${t.plain}${t.definition ? `\n  专业定义：${t.definition}` : ""}${t.prompt ? `\n  参考写法：${t.prompt}` : ''}`
   );
   const taskLine = note ? `\n\n我的原始需求：${note}` : '';
   return `请结合以下专业术语与隐性规范来处理/改写我的需求：\n\n${lines.join('\n')}${taskLine}`;

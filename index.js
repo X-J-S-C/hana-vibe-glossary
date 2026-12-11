@@ -56,15 +56,13 @@ async function writeState(sdk, state) {
 }
 
 function getAllTerms(state) {
-  const base =
-    state.syncedTerms && state.syncedTerms.length > 0
-      ? state.syncedTerms
-      : readJsonFile(BASE_TERMS_PATH, []);
+  const base = readJsonFile(BASE_TERMS_PATH, []);
+  const cachedExtras = state.syncedTerms || [];
   const extended = readJsonFile(EXTENDED_TERMS_PATH, []);
   const custom = (state.customTerms || []).map((t) => ({ ...t, isCustom: true }));
   const seen = new Set();
   const merged = [];
-  for (const list of [custom, base, extended]) {
+  for (const list of [custom, base, extended, cachedExtras]) {
     for (const item of list) {
       if (!item?.slug || seen.has(item.slug)) continue;
       seen.add(item.slug);
@@ -90,6 +88,7 @@ function searchTerms(terms, query, category) {
         ...(t.aliases || []),
         ...(t.tags || []),
         t.plain || "",
+        t.definition || "",
         t.scene || "",
         t.when || "",
       ]
@@ -152,7 +151,7 @@ export default defineApp(async (sdk) => {
       const text = hits
         .map(
           (t) =>
-            `- **${t.zh} (${t.en})** [${t.category}]\n  大白话：${t.plain}\n  场景：${t.when || t.scene || ""}\n  参考 Prompt：${t.prompt || ""}`
+            `- **${t.zh} (${t.en})** [${t.category}]\n  大白话：${t.plain}\n  场景：${t.scene || t.when || ""}${t.definition ? `\n  专业定义：${t.definition}` : ""}${t.prompt ? `\n  参考 Prompt：${t.prompt}` : ""}`
         )
         .join("\n\n");
       return {

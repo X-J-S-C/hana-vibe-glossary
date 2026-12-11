@@ -4,18 +4,18 @@
     "zh": "推拉镜头",
     "en": "Dolly In/Out",
     "aliases": [
-      "让相机往主体跟前走",
-      "把机位往后退着拍",
-      "固定焦距前后移动相机"
+      "镜头慢慢靠近",
+      "拿着相机往后退",
+      "画面往前推进",
+      "走进看细节"
     ],
     "category": "camera",
     "tags": [
       "运镜",
       "距离"
     ],
-    "plain": "摄影机沿拍摄方向实际靠近或远离主体。机位改变会改变透视，前景和背景在画面里的大小变化不同。",
-    "when": "想让观众逐渐从环境转向细节，或从一个细节退回去看清它所在的空间时。",
-    "prompt": "全画幅固定 35 mm，机位沿光轴从距铆钉 1.8 米处匀速推到 0.7 米，用时 4 秒，沿途跟焦。铆钉持续放大，两侧近处伞骨比后排工作架更快滑出画边。",
+    "plain": "相机真的往前走、往后退。比如从拍整张桌子，一路走到能看清桌上相机的刻度。",
+    "when": "想带观众从看清整个环境，一步步凑近盯住某个细节（或者反过来，从细节退出来看全貌）时。",
     "demo": {
       "type": "animation",
       "src": "demos/dolly-in-out.js",
@@ -32,7 +32,7 @@
       }
     ],
     "status": "draft",
-    "scene": "修伞摊上，镜头从两排悬垂的伞骨之间推过去，最后停在被卡住的铜铆钉前。",
+    "scene": "拍书桌上的复古相机，镜头从能看到整张桌子慢慢凑近，最后停在能看清镜头刻度的地方。",
     "ref": {
       "status": "ok",
       "src": "refs/dolly-in-out",
@@ -45,25 +45,26 @@
       "licenseUrl": "https://support.dji.com/help/content?customId=01700006482&lang=en&re=US&spaceId=17",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "摄影机沿拍摄方向实际靠近或远离主体。机位改变会改变透视，前景和背景在画面里的大小变化不同。"
   },
   {
     "slug": "orbit-shot",
     "zh": "环绕运镜",
     "en": "Orbit Shot",
     "aliases": [
-      "绕着主体走一小圈",
-      "从正面弧形走到侧面",
-      "镜头始终对着中心绕过去"
+      "绕着拍一圈",
+      "转到侧面看",
+      "360 度展示产品",
+      "围着人转镜头"
     ],
     "category": "camera",
     "tags": [
       "运镜",
       "角度"
     ],
-    "plain": "摄影机绕主体走一段弧线，镜头朝向主体，逐步看到它的不同侧面。",
-    "when": "主体本身不动，但需要在同一镜头里交代正面和侧面的结构关系时。",
-    "prompt": "以发报机为圆心，机位在半径 1.6 米的水平弧线上从正前方顺时针走 80°，6 秒完成。固定焦距和机位高度，发报机保持在画面中部，侧边传动杆逐步完整露出。",
+    "plain": "像绕着桌上的手机看一圈。相机边走边对着手机拍，把正面和侧面接着看。",
+    "when": "东西本身不会动，但你想在一个连续镜头里让人看清它有多厚、侧面长啥样时。",
     "demo": {
       "type": "animation",
       "src": "demos/orbit-shot.js",
@@ -80,7 +81,7 @@
       }
     ],
     "status": "draft",
-    "scene": "镜头绕过一台玻璃罩里的老式发报机，正面的按键之后露出机身侧边的传动杆。",
+    "scene": "桌上的新品手机放在那儿不动，镜头从屏幕正面顺滑绕到侧面，让人一眼看清机身有多薄、摄像头凸起多少。",
     "ref": {
       "status": "ok",
       "src": "refs/orbit-shot",
@@ -93,25 +94,26 @@
       "licenseUrl": "https://support.dji.com/help/content?customId=01700006482&lang=en&re=US&spaceId=17",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "摄影机绕主体走一段弧线，镜头朝向主体，逐步看到它的不同侧面。"
   },
   {
     "slug": "parallax",
     "zh": "视差",
     "en": "Parallax",
     "aliases": [
-      "近处掠得快远处挪得慢",
-      "横移时让前后景错开",
-      "用移动看出景物远近"
+      "近快远慢",
+      "前后景错开",
+      "坐车看窗外那种感觉",
+      "画面更有立体感"
     ],
     "category": "camera",
     "tags": [
       "运镜",
       "空间"
     ],
-    "plain": "机位移动时，远近物体在画面上的位移不同。移动量之差能让人读出物体之间的前后距离。",
-    "when": "多个物体在起始画面里互相叠住，需要靠连续运动把空间层次拉开时。",
-    "prompt": "保持相机朝向和焦距固定，4 秒内向右平移 0.8 米，取景同时纳入约 1 米外的栏杆、8 米外的缆桩和对岸白塔。三个层次都向画面左侧移动，栏杆位移最大，白塔最小。",
+    "plain": "坐车看窗外，近处的电线杆一闪就过，远处的山好像没怎么动。这种远近快慢不同，就叫视差。",
+    "when": "画面里前中后排了好几层东西，不想让它们挤成一张平面纸，想靠移动拉开空间感时。",
     "demo": {
       "type": "animation",
       "src": "demos/parallax.js",
@@ -128,7 +130,7 @@
       }
     ],
     "status": "draft",
-    "scene": "渡口隔着生锈的栏杆拍水面，近栏杆快速掠过，系缆桩缓慢挪动，对岸的白塔几乎停在原处。",
+    "scene": "镜头横着扫过咖啡馆窗边：近处的绿植飞快滑过，桌上的咖啡慢慢挪动，窗外对面的大楼几乎停在原地。",
     "ref": {
       "status": "ok",
       "src": "refs/parallax",
@@ -141,25 +143,26 @@
       "licenseUrl": "https://www.loc.gov/item/00694408/#rights-and-access",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "机位移动时，远近物体在画面上的位移不同。移动量之差能让人读出物体之间的前后距离。"
   },
   {
     "slug": "rembrandt-lighting",
     "zh": "伦勃朗光",
     "en": "Rembrandt Lighting",
     "aliases": [
-      "暗侧眼下留个亮三角",
-      "让鼻影接上脸颊的影子",
-      "用斜上方的光照出眼下三角"
+      "眼下一小块三角光",
+      "半边脸亮半边脸暗",
+      "有故事感的侧光",
+      "访谈电影光"
     ],
     "category": "lighting",
     "tags": [
       "人像",
       "布光"
     ],
-    "plain": "主光从脸的斜上方打下，鼻影接上暗侧脸颊的阴影，在暗侧眼睛下方留出一小块三角形亮区。",
-    "when": "希望人脸明显分出向光面和背光面，同时给暗侧眼下留一个可辨认的亮部时。",
-    "prompt": "以人物面朝方向为基准，主灯向左偏约 45°、抬高约 30°，固定人物头部朝向，微调灯位直到鼻影接上右颊阴影。右眼下出现一个闭合的小亮三角，暗侧其余脸颊保留阴影。",
+    "plain": "灯从脸的斜上方照。一边脸比较暗，但那边的眼睛下留着一小块三角形的亮光。",
+    "when": "拍深度访谈、人物特写，想让脸显得很立体、有情绪，又不想把暗的那半边脸完全拍黑时。",
     "demo": {
       "type": "compare",
       "src": "demos/rembrandt-lighting.js",
@@ -180,7 +183,7 @@
       }
     ],
     "status": "draft",
-    "scene": "木船修理师靠在架上休息，脸的一侧沉进棚内阴影，另一侧来的光在暗侧颧骨上留下一小块亮三角。",
+    "scene": "纪录片里老匠人坐在工作台前聊天，半边脸沐浴在窗光里，另一半脸藏在阴影中，眼下那块小亮三角让眼神依然有光。",
     "art": {
       "src": "art/rembrandt-1659",
       "title": "伦勃朗《自画像》，1659",
@@ -198,25 +201,26 @@
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg#Licensing",
       "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "主光从脸的斜上方打下，鼻影接上暗侧脸颊的阴影，在暗侧眼睛下方留出一小块三角形亮区。"
   },
   {
     "slug": "rim-light",
     "zh": "轮廓光",
     "en": "Rim Light",
     "aliases": [
-      "从背后给外缘打光",
-      "把肩线从暗背景里勾出来",
-      "沿着主体边上点一圈亮边"
+      "头发丝发光",
+      "肩膀边缘亮一圈",
+      "人物和暗背景分开",
+      "背后勾边光"
     ],
     "category": "lighting",
     "tags": [
       "人像",
       "边缘"
     ],
-    "plain": "从主体后方或侧后方打光，在朝向光源的边缘勾出亮线，让主体边缘和背景有明暗差。",
-    "when": "头发、衣料或物体外壳与背景明度接近，边界快要看不清时。",
-    "prompt": "将带蜂巢的条形灯放在检修员右后方约 135°，略高于帽顶，用遮扉挡住射向背景和镜头的光。右侧帽沿、肩线连续可见，正脸保持原曝光，画面无明显眩光。",
+    "plain": "从人身后打灯，让头发和肩膀亮出一道细边。哪怕背景很暗，人也不会跟背景糊成一团。",
+    "when": "主角穿深色衣服站在暗背景前，眼看就要和背景糊成一团黑时。",
     "demo": {
       "type": "compare",
       "src": "demos/rim-light.js",
@@ -233,7 +237,7 @@
       }
     ],
     "status": "draft",
-    "scene": "穿深灰防水服的检修员站在暗色隧道口，帽沿和右肩各有一段窄亮边。",
+    "scene": "夜里拍穿黑色外套的主播，在右后方补一道暖色光，发梢和肩膀立刻亮起一道金边，人一下子就立体了。",
     "ref": {
       "status": "ok",
       "src": "refs/rim-light",
@@ -245,25 +249,26 @@
       "source": "https://commons.wikimedia.org/wiki/File:Anna_Ancher_-_To_piger_set_i_modlys_-_Skagens_Museum_-_HAF5040.JPG",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Anna_Ancher_-_To_piger_set_i_modlys_-_Skagens_Museum_-_HAF5040.JPG#Licensing",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "从主体后方或侧后方打光，在朝向光源的边缘勾出亮线，让主体边缘和背景有明暗差。"
   },
   {
     "slug": "three-point-lighting",
     "zh": "三点布光",
     "en": "Three-Point Lighting",
     "aliases": [
-      "一盏定方向一盏提阴影一盏勾边",
-      "正面两侧加背后各布一盏灯",
-      "把脸的明暗和背后的亮边分开打"
+      "拍口播怎么布三盏灯",
+      "脸太黑怎么补光",
+      "人像经典布光",
+      "口播打光套路"
     ],
     "category": "lighting",
     "tags": [
       "人像",
       "布光"
     ],
-    "plain": "用主光确定受光方向，用补光控制阴影深浅，再用后方的灯把主体边缘从背景中分出来。",
-    "when": "固定机位要连续拍人，需要分别控制脸部明暗和人物与背景的分离程度时。",
-    "prompt": "柔光主灯放在人物左前方 45°，补灯放右前方 20°。在人物位置分别测光，补光比主光低 1.5 挡。第三灯从右后上方照头肩，成片中两颊有明暗差，暗侧眼睛可读，肩线和柜面分开。",
+    "plain": "三处灯光各管一件事：一盏照脸，一盏把太黑的地方补亮，一盏从背后照出亮边。",
+    "when": "固定机位录口播、采访或教程，想画面干干净净、人脸有立体感又不至于一团黑时。",
     "demo": {
       "type": "compare",
       "src": "demos/three-point-lighting.js",
@@ -280,7 +285,7 @@
       }
     ],
     "status": "draft",
-    "scene": "档案修复员在深木柜前录讲解，左颊最亮，右颊仍看得出表情，深色衣领在柜面前有清楚的边。",
+    "scene": "书房录口播：左前主灯照亮脸，右前弱一点的灯柔化阴影，身后一盏小灯打亮肩线，人在深色书架前特别精神。",
     "ref": {
       "status": "ok",
       "src": "refs/three-point-lighting",
@@ -293,25 +298,26 @@
       "licenseUrl": "https://www.arri.com/resource/blob/83996/409091c612f371b0c68b41d9dcb636db/arri-lighting-handbook-english-data.pdf",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "用主光确定受光方向，用补光控制阴影深浅，再用后方的灯把主体边缘从背景中分出来。"
   },
   {
     "slug": "shallow-depth-of-field",
     "zh": "浅景深",
     "en": "Shallow Depth of Field",
     "aliases": [
-      "只让焦点附近一小段清楚",
-      "清楚的范围压得很薄",
-      "前后稍离开焦点就虚掉"
+      "背景虚化",
+      "背景糊掉只留人清楚",
+      "大光圈效果",
+      "突出主体"
     ],
     "category": "composition",
     "tags": [
       "对焦",
       "空间"
     ],
-    "plain": "焦点前后能被看作清晰的距离范围很窄，稍微偏离这段范围的物体就会发虚。",
-    "when": "同一画面里有多层物件，需要只让指定距离上的关键细节清晰可读时。",
-    "prompt": "全画幅装 90 mm 微距镜头，设 f/4，近拍底片编号。让滴管尖比编号近 3 厘米，夹齿比编号远 5 厘米，手动放大对焦到数字笔画。回放时编号可读，滴管尖和夹齿的边缘都发软。",
+    "plain": "你看得清这个人的眼睛，但他身前的花和背后的墙都糊了。只有离眼睛差不多远的东西还清楚。",
+    "when": "背景太乱、不想抢戏，想让观众第一眼就死死盯住主角时。",
     "demo": {
       "type": "compare",
       "src": "demos/shallow-depth-of-field.js",
@@ -328,7 +334,7 @@
       }
     ],
     "status": "draft",
-    "scene": "显影台上，焦点落在底片边缘的一串编号上，前面滴管的尖端和后面夹子的齿都虚掉。",
+    "scene": "在杂乱的咖啡馆拍桌上的拉花拿铁，杯沿和拉花清清楚楚，后面走动的客人和窗框全糊成柔和的色块。",
     "ref": {
       "status": "ok",
       "src": "refs/shallow-depth-of-field",
@@ -340,25 +346,26 @@
       "source": "https://commons.wikimedia.org/wiki/File:Black-Eyed_Susans_(20963942291).jpg",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "焦点前后能被看作清晰的距离范围很窄，稍微偏离这段范围的物体就会发虚。"
   },
   {
     "slug": "rule-of-thirds",
     "zh": "三分法",
     "en": "Rule of Thirds",
     "aliases": [
-      "用九宫格摆主体",
-      "把主体放在三分线附近",
-      "重要细节对齐格线交点"
+      "九宫格构图",
+      "别放正中间",
+      "主角偏一点放",
+      "井字格交点"
     ],
     "category": "composition",
     "tags": [
       "位置",
       "取景"
     ],
-    "plain": "把画面横竖各等分为三格，沿分割线或在四个交点附近摆放主体和关键边界。",
-    "when": "要在一张图里同时保留主体和它正在观察或将要进入的空间时。",
-    "prompt": "用 16:9 取景并打开九宫格，将面朝右的观鸟员的眼睛放在约 (33%, 33%) 处，坐标从左上起算。右侧两列保留连续苇荡，画面右边缘留出视线前方的余量。",
+    "plain": "在画面上想象一个井字格，把人或地平线放在格线附近。不必每次都放正中间。",
+    "when": "拍人或景物时，不想画面像证件照一样呆板，想给主角视线或走动方向留出空间时。",
     "demo": {
       "type": "compare",
       "src": "demos/rule-of-thirds.js",
@@ -375,7 +382,7 @@
       }
     ],
     "status": "draft",
-    "scene": "观鸟员的眼睛落在左上交点附近，头朝右，画面右侧留着尚未落鸟的苇荡。",
+    "scene": "拍海边看日落的人，把人放在左边竖线上、脸朝右看，右边大片留给海面和落日，画面舒服极了。",
     "ref": {
       "status": "ok",
       "src": "refs/rule-of-thirds",
@@ -387,25 +394,26 @@
       "source": "https://commons.wikimedia.org/wiki/File:Lone_tree_above_snow_field._(a626d559930340cbbcb28c2170725ca1).JPG",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lone_tree_above_snow_field._(a626d559930340cbbcb28c2170725ca1).JPG#Licensing",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "把画面横竖各等分为三格，沿分割线或在四个交点附近摆放主体和关键边界。"
   },
   {
     "slug": "negative-space",
     "zh": "留白",
     "en": "Negative Space",
     "aliases": [
-      "在主体旁留一大片干净区域",
-      "让背景安静下来",
-      "用大块简单背景衬出小主体"
+      "画面太挤空一点",
+      "留块干净背景",
+      "极简高级感",
+      "留出写字的地方"
     ],
     "category": "composition",
     "tags": [
       "取景",
       "空间"
     ],
-    "plain": "在主体周围保留纹理、色差或边缘较少的区域，让主体的位置和轮廓更容易被看见。",
-    "when": "主体很小或动作幅度很轻，需要减少周围与它争夺注意力的细节时。",
-    "prompt": "俯拍湿沙，把蟹壳中心放在画面宽约 76%、高约 72% 的位置，蟹壳宽约为画面宽度的 8%。左上至少一半画幅保持连续低对比沙面，清走碎贝壳，保留不抢眼的浅水痕。",
+    "plain": "拍一杯咖啡时，桌面故意空一大片，不塞别的东西。这样一眼就能看到咖啡，也有地方放字。",
+    "when": "想做出高级、安静的极简感，或者做海报时需要专门腾出一块干净地方放标题文案时。",
     "demo": {
       "type": "compare",
       "src": "demos/negative-space.js",
@@ -422,7 +430,7 @@
       }
     ],
     "status": "draft",
-    "scene": "退潮后的灰沙占了大半幅，一枚小蟹壳停在右下角，周围只有几道浅浅的水痕。",
+    "scene": "做手工陶器海报，把小茶杯放在右下角，左边空出一大片干净的浅灰墙面，既显质感又正好放活动标题。",
     "ref": {
       "status": "ok",
       "src": "refs/negative-space",
@@ -434,25 +442,26 @@
       "source": "https://commons.wikimedia.org/wiki/File:Lone_tree_and_snowy_hills_in_Hayden_Valley.jpg",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lone_tree_and_snowy_hills_in_Hayden_Valley.jpg#Licensing",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "在主体周围保留纹理、色差或边缘较少的区域，让主体的位置和轮廓更容易被看见。"
   },
   {
     "slug": "ease-in-out",
     "zh": "缓入缓出",
     "en": "Ease In / Ease Out",
     "aliases": [
-      "起步和收尾放慢",
-      "中间快两头慢",
-      "先提速再减速"
+      "起步慢停下慢",
+      "别突然刹住",
+      "动画太机械不自然",
+      "丝滑动效"
     ],
     "category": "motion",
     "tags": [
       "速度",
       "过渡"
     ],
-    "plain": "把一段位移的速度分配到起点和终点。缓入是起步慢，缓出是到站慢，连用时两头慢、中间快。",
-    "when": "元素要在同一画面内从一个稳定位置移到另一个稳定位置，而且观众需要跟上它的路径时。",
-    "prompt": "让缩略地图控制的视口沿直线移动 240 px，时长 320 ms，使用 cubic-bezier(0.42, 0, 0.58, 1)。在等时采样中，首尾两段的位移都小于中段，最终停在目标坐标。",
+    "plain": "东西先慢慢动起来，中间走快一点，快到终点时再慢慢停下。",
+    "when": "做卡片滑出、弹窗移动或镜头平移，想摆脱“PPT 匀速硬挪”的廉价感时。",
     "demo": {
       "type": "animation",
       "src": "demos/ease-in-out.js",
@@ -469,7 +478,7 @@
       }
     ],
     "status": "draft",
-    "scene": "画板放大到 200% 后，点击缩略地图右下角，视口从左上角平移过去，停稳时仍能认出刚才掠过的标注。",
+    "scene": "手机里点开一张详情卡片，它从屏幕边上轻轻起步加速滑进来，快到中间时温柔减速停稳。",
     "ref": {
       "status": "ok",
       "src": "refs/ease-in-out",
@@ -481,25 +490,26 @@
       "licenseUrl": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function",
       "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/easing-function",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "把一段位移的速度分配到起点和终点。缓入是起步慢，缓出是到站慢，连用时两头慢、中间快。"
   },
   {
     "slug": "overshoot-spring",
     "zh": "回弹",
     "en": "Overshoot / Spring",
     "aliases": [
-      "冲过一点再回来",
       "弹一下落稳",
-      "越过终点再收住"
+      "冲过头再弹回来",
+      "QQ 弹弹的动效",
+      "果冻弹簧感"
     ],
     "category": "motion",
     "tags": [
       "速度",
       "过渡"
     ],
-    "plain": "让元素像被弹簧拉向目标。阻尼较低时，它会先越过终点，再回落并停稳。",
-    "when": "控件经历了拖放、归位或吸附，需要用运动表现碰到边界后的弹性时。",
-    "prompt": "模拟选座图从 x=64 px 回到边界 x=0。设置阻尼比 ζ=0.60、固有角频率 16 rad/s、释放初速度为 0。首次越界约 6 px，450 ms 内进入 ±1 px 范围并保持在边界。",
+    "plain": "像弹簧一样，先冲过头一点，再收回来停在该停的位置。",
+    "when": "按钮弹起、提示卡跳出来或松手归位时，想让界面显得活泼、有物理手感时。",
     "demo": {
       "type": "animation",
       "src": "demos/overshoot-spring.js",
@@ -516,7 +526,7 @@
       }
     ],
     "status": "draft",
-    "scene": "演出选座图上，用户把视图拖出左侧边界后松手，座位图越过可拖动边界一点，再贴回边缘。",
+    "scene": "拖动手机里的地图滑出边界后松手，地图会先往回弹过头一点点，再轻柔地贴回边缘停住。",
     "ref": {
       "status": "ok",
       "src": "refs/overshoot-spring",
@@ -528,25 +538,26 @@
       "licenseUrl": "https://developer.apple.com/videos/play/wwdc2023/10158/?time=626",
       "source": "https://developer.apple.com/videos/play/wwdc2023/10158/?time=626",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "让元素像被弹簧拉向目标。阻尼较低时，它会先越过终点，再回落并停稳。"
   },
   {
     "slug": "stagger",
     "zh": "错峰入场",
     "en": "Stagger",
     "aliases": [
-      "一个接一个亮相",
-      "分拍开始动",
-      "后一个晚半拍"
+      "一个接一个出来",
+      "排队依次出现",
+      "别一起冒出来",
+      "卡片波浪式出现"
     ],
     "category": "motion",
     "tags": [
       "入场",
       "节拍"
     ],
-    "plain": "同一组元素用相同或相近的入场动作，只把各自的起始时刻错开。",
-    "when": "一组并列内容需要按阅读顺序被注意到，同时整组仍要快速出现时。",
-    "prompt": "按时间、鸟种、数量、地点的顺序入场，四项分别延迟 0、40、80、120 ms，各用 180 ms 从下方 8 px 和透明状态过渡到原位。以首项启动计时，300 ms 时全部可读。",
+    "plain": "一排卡片不一起出来，而是第一张先出，第二张晚一点，第三张又晚一点。",
+    "when": "一屏要同时展示 3～6 张卡片或菜单项，想引导视线按顺序看、又让页面显得轻盈高级时。",
     "demo": {
       "type": "animation",
       "src": "demos/stagger.js",
@@ -563,7 +574,7 @@
       }
     ],
     "status": "draft",
-    "scene": "观鸟记录页切到「今天」，同一次观察里的时间、鸟种、数量和地点按字段顺序陆续浮现。",
+    "scene": "打开歌单页面，四张专辑封面不是一下子全糊脸上，而是从左到右隔一小拍、像排着队一样依次轻轻浮上来。",
     "ref": {
       "status": "ok",
       "src": "refs/stagger",
@@ -575,25 +586,26 @@
       "licenseUrl": "https://gsap.com/resources/getting-started/Staggers/",
       "source": "https://gsap.com/resources/getting-started/Staggers/",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "同一组元素用相同或相近的入场动作，只把各自的起始时刻错开。"
   },
   {
     "slug": "kinetic-typography",
     "zh": "动态排版",
     "en": "Kinetic Typography",
     "aliases": [
-      "让字的动作也说话",
-      "让文字演出意思",
-      "用字的移动表现语气"
+      "文字跟着声音动",
+      "字幕踩点跳出来",
+      "字也会演戏",
+      "重点字放大弹一下"
     ],
     "category": "typography",
     "tags": [
       "文字",
       "节拍"
     ],
-    "plain": "把字的位移、大小或形变也用来表达语意，让文字的动作成为信息的一部分。",
-    "when": "关键句的力度、停顿或方向本身有意义，需要观众从文字动作里读出来时。",
-    "prompt": "制作 3 秒字卡。0.20 s 全句出现并保持可读，0.80–2.00 s 全句基线匀速上移 32 px。只有「缓慢」在 0.80–1.80 s 保持强调色，移动结束后定住到第 3 秒。",
+    "plain": "让字自己动起来。比如字幕说「砰」，那个字突然弹大，不开声音也看得出哪里是重音。",
+    "when": "做短视频开头、宣传片金句，想让观众不插耳机、光看文字动静也能一眼抓住重点和情绪时。",
     "demo": {
       "type": "animation",
       "src": "demos/kinetic-typography.js",
@@ -610,7 +622,7 @@
       }
     ],
     "status": "draft",
-    "scene": "地质展导览念到「岩层缓慢抬升」时，基线向上挪动，「缓慢」在同一行停得更久。",
+    "scene": "视频开头念到“看重点”三个字，文字一个接一个蹦出来，念到“重”字时它猛地放大震一下再落回原位。",
     "ref": {
       "status": "ok",
       "src": "refs/kinetic-typography",
@@ -622,7 +634,8 @@
       "licenseUrl": "https://www.adobe.com/products/aftereffects/text-animation.html",
       "source": "https://www.adobe.com/products/aftereffects/text-animation.html",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "把字的位移、大小或形变也用来表达语意，让文字的动作成为信息的一部分。"
   },
   {
     "slug": "visual-hierarchy",
@@ -630,17 +643,17 @@
     "en": "Visual Hierarchy",
     "aliases": [
       "一眼先看到重点",
-      "给信息排阅读顺序",
-      "用大小和明暗分主次"
+      "标题突出主次分明",
+      "排版太乱不知道先看哪",
+      "信息分清轻重缓急"
     ],
     "category": "typography",
     "tags": [
       "文字",
       "主次"
     ],
-    "plain": "通过字号、粗细、明暗和位置安排阅读顺序，让重要信息先进入视线。",
-    "when": "一屏里同时有状态、数值和操作，用户需要在短时间内先找出最重要的一项时。",
-    "prompt": "在 360 px 宽的滤芯页，把「6 天」设为 40 px 粗体，滤芯名称为 18 px，型号和更换日期为 14 px，正文对比度保持至少 4.5:1。做 5 秒浏览测试，至少 4/5 的人先说出剩余天数。",
+    "plain": "让人一眼先看到最重要的字。比如票价写大一点，退票说明写小一点，读的人自然知道先看哪儿。",
+    "when": "一张海报或手机屏上同时塞了标题、价格、时间和说明，怕用户一眼看花、抓不住重点时。",
     "demo": {
       "type": "animation",
       "src": "demos/visual-hierarchy.js",
@@ -657,7 +670,7 @@
       }
     ],
     "status": "draft",
-    "scene": "净水器面板上，「滤芯剩余 6 天」占据最醒目的位置，型号和上次更换日期退到第二层。",
+    "scene": "净水器 App 首页把“滤芯剩余 6 天”做成大号粗体放最上面，滤芯型号和上次更换日期做成小号浅灰字放在下面。",
     "ref": {
       "status": "ok",
       "src": "refs/visual-hierarchy",
@@ -670,25 +683,26 @@
       "source": "https://media.nngroup.com/media/articles/attachments/Principles_Visual_Design-A4.pdf",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "通过字号、粗细、明暗和位置安排阅读顺序，让重要信息先进入视线。"
   },
   {
     "slug": "line-height",
     "zh": "行距",
     "en": "Line Height / Leading",
     "aliases": [
-      "给上下两行留空",
-      "调开文字的行与行",
-      "让多行字别挤在一起"
+      "行挤在一起",
+      "上下两行太密",
+      "字行松一点",
+      "读着容易串行"
     ],
     "category": "typography",
     "tags": [
       "文字",
       "间距"
     ],
-    "plain": "行高是每行文字占用的垂直高度。在同样字号和字体下，调高它通常也会拉开相邻基线。",
-    "when": "正文会换成多行，且读者需要频繁从上一行末尾找到下一行开头时。",
-    "prompt": "给 320 px 宽的物种卡正文设 16 px 字号和 26 px 行高，段间再加 10 px。用同一字体渲染四行时，量得相邻基线相差 26 px，检查拼音声调与上下行均无碰撞。",
+    "plain": "从这一行字的同一位置量到下一行有多远。调大一点，几行字就没那么挤，换行也不容易看串。",
+    "when": "手机屏幕或网页上有一大段多行介绍，看着密密麻麻让人没耐心读下去时。",
     "demo": {
       "type": "animation",
       "src": "demos/line-height.js",
@@ -705,7 +719,7 @@
       }
     ],
     "status": "draft",
-    "scene": "自然课堂的物种卡在手机上出现四行辨识说明，长短不一的行仍能顺着读下去。",
+    "scene": "手机端文章正文把行距调成字号的 1.6 倍左右，上下行之间有了呼吸感，读长段落再也不容易看串行。",
     "ref": {
       "status": "ok",
       "src": "refs/line-height",
@@ -717,25 +731,26 @@
       "licenseUrl": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
       "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/line-height",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "行高是每行文字占用的垂直高度。在同样字号和字体下，调高它通常也会拉开相邻基线。"
   },
   {
     "slug": "component",
     "zh": "组件",
     "en": "Component",
     "aliases": [
-      "部件封装",
-      "可复用控件",
-      "独立交互单元"
+      "重复的小块",
+      "像乐高积木一样拼页面",
+      "卡片复用",
+      "改一处全站跟着变"
     ],
     "category": "code",
     "tags": [
       "页面",
       "复用"
     ],
-    "plain": "组件通过清晰的输入、输出和组合边界承载一段可复用的界面与行为。",
-    "when": "同一种日期选择规则开始出现在多个业务入口时，可把交互规则收拢到一个组件。",
-    "prompt": "提取 DatePicker 组件，定义 value、可选日期范围和变更回调。保留键盘导航与错误状态，用两个不同业务页面验证组件无需感知业务来源。",
+    "plain": "把常用的一块界面做成可以反复用的小零件。比如做一次商品卡片，以后换张图、换个名字就能用。",
+    "when": "好几个页面都要放长得一样的卡片或弹窗，不想复制粘贴改到怀疑人生时。",
     "demo": {
       "type": "diagram",
       "src": "demos/component.js",
@@ -752,7 +767,7 @@
       }
     ],
     "status": "draft",
-    "scene": "会议室预订和访客登记都要选择日期，两个页面只给日期控件传可选范围与初始值。",
+    "scene": "订会议室和访客登记两个页面都要选日期，把“日期选择器”做成一个组件，两个页面直接拿来用，以后改样式只改一份代码。",
     "ref": {
       "status": "ok",
       "src": "refs/component",
@@ -764,25 +779,26 @@
       "licenseUrl": "https://react.dev/learn/your-first-component",
       "source": "https://react.dev/learn/your-first-component",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "组件通过清晰的输入、输出和组合边界承载一段可复用的界面与行为。"
   },
   {
     "slug": "responsive-layout",
     "zh": "响应式布局",
     "en": "Responsive Layout",
     "aliases": [
-      "宽度自适应",
-      "窄屏换列",
-      "随容器重排"
+      "手机电脑都能看",
+      "小屏自动换行",
+      "网页自适应屏幕",
+      "手机打开别挤变形"
     ],
     "category": "code",
     "tags": [
       "页面",
       "适配"
     ],
-    "plain": "响应式布局让内容随可用空间换列、伸缩或重排，保持信息的阅读顺序和操作可达性。",
-    "when": "页面在窄窗、手机和大屏上共用时，用可用宽度决定列数与间距。",
-    "prompt": "用 Grid 结合内容最小宽度决定列数。验收 360、768 和 1440 像素宽度，检查长标签换行、焦点顺序和页面级横向溢出。",
+    "plain": "同一页在电脑上能并排放三张卡，手机屏幕窄了，就把卡片改成一张接一张往下排。",
+    "when": "做出来的网站既要让别人用电脑看，也要让手机打开时字不挤、图不截断时。",
     "demo": {
       "type": "diagram",
       "src": "demos/responsive-layout.js",
@@ -799,7 +815,7 @@
       }
     ],
     "status": "draft",
-    "scene": "同一张排班表嵌入全屏页面和较窄的侧栏，侧栏中把每行信息改为纵向分组。",
+    "scene": "作品集网站在电脑上是一排三张卡片横着摆，用手机打开时自动变成一张占满一行、顺着往下滑。",
     "ref": {
       "status": "ok",
       "src": "refs/responsive-layout",
@@ -811,25 +827,26 @@
       "licenseUrl": "https://design-system.service.gov.uk/",
       "source": "https://design-system.service.gov.uk/",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "响应式布局让内容随可用空间换列、伸缩或重排，保持信息的阅读顺序和操作可达性。"
   },
   {
     "slug": "api",
     "zh": "接口",
     "en": "API",
     "aliases": [
-      "程序调用约定",
-      "服务调用口",
-      "数据契约"
+      "让两个程序互相说话",
+      "去别的地方拿数据",
+      "接外部服务",
+      "请求和返回"
     ],
     "category": "code",
     "tags": [
       "数据",
       "连接"
     ],
-    "plain": "API 约定调用方可以请求的能力、输入及返回结果，并界定失败时如何反馈。",
-    "when": "移动端和后台任务都需获取同一份配送状态时，先明确调用契约再分别实现。",
-    "prompt": "为查询包裹状态定义参数、响应字段和可区分的失败码。给出成功、未知编号与服务不可用的示例，并测试调用方如何处理三类结果。",
+    "plain": "像按菜单给厨房下单。一个程序照约定发出请求，另一个程序给它结果，不用知道对方里头怎么做。",
+    "when": "想在自己的网页里用别人现成的能力（比如查天气、发短信、调用大模型）时。",
     "demo": {
       "type": "diagram",
       "src": "demos/api.js",
@@ -846,7 +863,7 @@
       }
     ],
     "status": "draft",
-    "scene": "仓库看板按订单编号查询包裹状态，并区分编号不存在和上游暂不可用。",
+    "scene": "做个天气小工具，用户输入城市点“查询”，页面就通过天气 API 去问气象服务，再把返回的温度填到卡片里。",
     "ref": {
       "status": "ok",
       "src": "refs/api",
@@ -859,26 +876,27 @@
       "source": "https://docs.github.com/en/rest/using-the-rest-api/getting-started-with-the-rest-api",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "API 约定调用方可以请求的能力、输入及返回结果，并界定失败时如何反馈。"
   },
   {
     "slug": "dolly-zoom",
     "zh": "希区柯克变焦",
     "en": "Dolly Zoom",
     "aliases": [
-      "相机后退时同时拉长焦距",
-      "人物大小稳住让背景变大",
-      "移动机位和变焦互相抵消"
+      "人不动背景突然变大",
+      "走廊突然变长",
+      "让人眩晕的镜头",
+      "大白鲨经典镜头"
     ],
     "category": "camera",
     "tags": [
       "运镜",
       "透视"
     ],
-    "scene": "值班员认出柜门封条被换过，脸在画面里仍然同样大，身后整排储物柜却显得挤近了。",
-    "plain": "摄影机后退时加长焦距，前推时缩短焦距，让主体大小大致固定，背景相对主体的比例明显变化。",
-    "when": "要在某个认知转折上让观众感到空间突然改变，同时把人物在画面里的大小稳住时。",
-    "prompt": "人物站定，身后 8 米保留成排储物柜。相机沿轴线在 4 秒内从距脸 3 米退到 6 米，同步从约 35 mm 变到 70 mm 并跟焦。以监视器里的头部框线微调变焦，头部高度变化小于 5%，柜门在画面中明显变大。",
+    "scene": "主角回头发现门开了，人还在画面里一样大，但身后的整条走廊像是突然挤压过来，压迫感瞬间拉满。",
+    "plain": "相机一边往后退，一边把人放大，让人始终一样大。身后的走廊却像突然挤了过来。",
+    "when": "拍主角突然反应过来“大事不妙”、心里咯噔一下的瞬间，用扭曲的空间感把紧张感拉满。",
     "demo": {
       "type": "animation",
       "src": "demos/dolly-zoom.js",
@@ -907,26 +925,27 @@
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hitchcock_zoom_KQ_DY.gif#Licensing",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "摄影机后退时加长焦距，前推时缩短焦距，让主体大小大致固定，背景相对主体的比例明显变化。"
   },
   {
     "slug": "butterfly-lighting",
     "zh": "蝴蝶光",
     "en": "Butterfly Lighting",
     "aliases": [
-      "正面从额头上方打光",
-      "让鼻影短短地落在正下方",
-      "把两边脸颊打得近乎对称"
+      "鼻子下面一小块影子",
+      "正面美颜打光",
+      "两边脸一样亮",
+      "美妆人像打光"
     ],
     "category": "lighting",
     "tags": [
       "人像",
       "灯位"
     ],
-    "scene": "陶艺师正对镜头记录脸上的釉粉痕迹，鼻下有一块短影，两侧颧骨的受光位置接近。",
-    "plain": "主灯放在脸的正前上方，让鼻子下方形成居中、形似蝴蝶的短影，两侧脸颊的明暗近似对称。",
-    "when": "人物正面朝镜头，需要保留颧骨和下颌的体积，同时让脸的左右受光平衡时。",
-    "prompt": "人物正对相机，柔光灯放在脸的中线上，起始仰角约 35°。微调灯高，使鼻影居中并在上唇前结束。回看两颊的亮部近似对称，双眼保留眼神光。",
+    "scene": "拍美妆博主正面试色，主灯架在镜头正上方偏高处，两边脸颊均匀发亮，鼻尖下只有一小撮短短的影子，不会拖到嘴唇上。",
+    "plain": "把灯放在脸的正前上方，鼻子下面会有一小块像蝴蝶的影子，两边脸亮得差不多。",
+    "when": "拍正面美妆、时尚人像特写，想让皮肤通透、两颊对称，同时又显鼻梁高、颧骨立体时。",
     "demo": {
       "type": "compare",
       "src": "demos/butterfly-lighting.js",
@@ -954,26 +973,27 @@
       "source": "https://commons.wikimedia.org/wiki/File:Marlene-Dietrich-1936.jpg",
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Marlene-Dietrich-1936.jpg#Licensing",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "主灯放在脸的正前上方，让鼻子下方形成居中、形似蝴蝶的短影，两侧脸颊的明暗近似对称。"
   },
   {
     "slug": "safe-area",
     "zh": "安全区",
     "en": "Safe Area",
     "aliases": [
-      "把关键信息放在显示得全的地方",
-      "给画边和按钮留余量",
-      "字幕和要点避开界面遮挡"
+      "字幕被点赞按钮挡住",
+      "视频底下字看不见",
+      "避开平台图标",
+      "竖屏字幕放哪安全"
     ],
     "category": "composition",
     "tags": [
       "竖屏",
       "字幕"
     ],
-    "scene": "竖屏急救教学里，手指按压的位置和步骤文字都落在画面中部，发布页右边的按钮和底部操作栏避开了这两处。",
-    "plain": "按成片的裁切范围和界面遮挡位置，在画面里划出关键信息能完整显示的区域。",
-    "when": "片子会在带字幕、按钮或播放控件的界面里展示，人物和文字又需要同时看清时。",
-    "prompt": "以左上为原点，在 1080×1920 的竖屏底稿叠加目标播放界面。先把步骤字和手指接触点放进 x=96–864、y=180–1460 的框内，再按实测遮罩调整。用目标界面预览，首末字与接触点都完整可见。",
+    "scene": "剪竖屏教学视频时，先用发布预览看按钮盖在哪儿。字幕如果压到右边的点赞栏，就往里挪一点。",
+    "plain": "把字幕放在画面里不容易被按钮盖住、也不容易被裁掉的位置。发到哪儿，就按哪儿的预览检查。",
+    "when": "剪竖屏短视频、做封面图时，防止辛辛苦苦写的字幕发出去被平台界面盖掉一半。",
     "demo": {
       "type": "compare",
       "src": "demos/safe-area.js",
@@ -1001,26 +1021,27 @@
       "licenseUrl": "https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads?lang=en",
       "source": "https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads?lang=en",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "按成片的裁切范围和界面遮挡位置，在画面里划出关键信息能完整显示的区域。"
   },
   {
     "slug": "shared-element-transition",
     "zh": "共享元素转场",
     "en": "Shared Element Transition",
     "aliases": [
-      "同一个东西跨页移动",
-      "从卡片原位展开",
-      "带着原图切到详情"
+      "小图直接放大成详情页",
+      "点卡片原地展开",
+      "切页别闪一下",
+      "苹果相册那种放大过渡"
     ],
     "category": "motion",
     "tags": [
       "切页",
       "过渡"
     ],
-    "scene": "楼宇巡检地图里的漏水点照片只有指甲大小，点开后这张照片移到报告顶部并展开，返回时缩回原来的点位。",
-    "plain": "把两个页面里代表同一对象的元素，在切页期间当成一个连续的物体来移动和变形。",
-    "when": "列表与详情共享同一张图、标题或标记，用户需要看清新页面对应刚点开的哪一项时。",
-    "prompt": "以记录 ID 关联地图缩略图和详情头图。300 ms 内插值屏幕坐标、尺寸和圆角，并连续插值裁切区域，保持同一处水痕可追踪。返回沿反向路径，转场期间只显示一张照片。",
+    "scene": "在相册网格里点一张风景缩略图，这张图直接从原位丝滑放大铺满全屏，返回时再缩回原来的小格子里。",
+    "plain": "点相册里的小照片，它顺着原来的位置放大成整张照片。换了页面，你也能认出还是刚才那张。",
+    "when": "从列表点进详情页，两页都有同一张封面图或卡片，想让用户清楚知道自己点开了哪一个时。",
     "demo": {
       "type": "compare",
       "src": "demos/shared-element-transition.js",
@@ -1048,26 +1069,27 @@
       "licenseUrl": "https://developer.android.com/develop/ui/compose/animation/shared-elements",
       "source": "https://developer.android.com/develop/ui/compose/animation/shared-elements",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "把两个页面里代表同一对象的元素，在切页期间当成一个连续的物体来移动和变形。"
   },
   {
     "slug": "bento-grid",
     "zh": "便当盒布局",
     "en": "Bento Grid",
     "aliases": [
-      "大卡小卡拼在一起",
-      "按格子拼卡片",
-      "大小不同也对齐"
+      "大小卡片拼一起",
+      "方块拼盘布局",
+      "苹果发布会总结图",
+      "大卡旁边放小卡"
     ],
     "category": "typography",
     "tags": [
       "卡片",
       "网格"
     ],
-    "scene": "社区菜园控制台把未来三天浇水图表放在大格，土壤湿度、雨水箱和轮值联系人各占小格。",
-    "plain": "把不同大小的卡片拼到同一套网格上，跨行跨列的卡片也共享对齐线和间隙。",
-    "when": "同屏有多种相互独立的内容，优先级或内容量不同，仍要看起来属于同一个版面时。",
-    "prompt": "桌面用 4 个等宽列、16 px 间隙、144 px 基础行高。浇水图表跨左侧两列两行，右侧第一行放两张单格卡，第二行放一张双列卡。小于 600 px 改为单列，阅读顺序始终从图表开始。",
+    "scene": "做个人主页或产品亮点页：左边一大格放主海报，右边上面两小格放日期和地点，下面一中格放简介，拼得像个精致便当盒。",
+    "plain": "像便当盒，大小不一的格子拼在一起，边都对齐。重点给大格，小信息放小格。",
+    "when": "一屏里要放好几块互不相关但都很重要的内容（图表、数据、入口），想既分清主次又整齐好看时。",
     "demo": {
       "type": "animation",
       "src": "demos/bento-grid.js",
@@ -1095,26 +1117,27 @@
       "licenseUrl": "https://magicui.design/docs/components/bento-grid",
       "source": "https://magicui.design/docs/components/bento-grid",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "把不同大小的卡片拼到同一套网格上，跨行跨列的卡片也共享对齐线和间隙。"
   },
   {
     "slug": "environment-variable",
     "zh": "环境变量",
     "en": "Environment Variable",
     "aliases": [
-      "启动时注入的值",
-      "进程配置项",
-      "部署环境参数"
+      "密钥放哪里安全",
+      "代码里别写死密码",
+      "传 GitHub 别把密码传上去",
+      "换台电脑换配置"
     ],
     "category": "code",
     "tags": [
       "配置",
       "密钥"
     ],
-    "scene": "开发和预发布共用镜像，由部署配置分别注入服务地址与凭据引用。",
-    "plain": "环境变量是进程启动时可读取的键值配置，用于将部署环境的差异与代码解耦。",
-    "when": "同一份程序要连接不同环境的服务，或需要在运行时读取凭据时使用。",
-    "prompt": "列出必须的环境变量与可选默认值，启动时验证其格式。提供仅含占位示例的配置模板，缺值错误只提示变量名，避免日志输出密钥。",
+    "scene": "让电脑上的测试版本和线上服务器各连自己的数据库。数据库地址和密钥在各自的运行环境里配好，不写进网页或传到仓库。",
+    "plain": "网址、开关或密钥可以在运行程序的地方单独填。代码只写去哪儿拿，不把每台机器的值写死。",
+    "when": "要把代码开源或发给队友，或者同一份代码要在自己电脑和线上服务器连不同数据库时。",
     "demo": {
       "type": "diagram",
       "src": "demos/environment-variable.js",
@@ -1142,26 +1165,27 @@
       "licenseUrl": "https://github.com/motdotla/dotenv",
       "source": "https://github.com/motdotla/dotenv",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "环境变量是进程启动时可读取的键值配置，用于将部署环境的差异与代码解耦。"
   },
   {
     "slug": "empty-state",
     "zh": "空状态",
     "en": "Empty State",
     "aliases": [
-      "没条目时告诉人下一步",
-      "给空列表说明缘由",
-      "零结果也给出口"
+      "列表空着怎么办",
+      "别只写暂无数据",
+      "第一次打开啥也没有",
+      "搜不到结果怎么提示"
     ],
     "category": "product",
     "tags": [
       "首次使用",
       "列表"
     ],
-    "scene": "器材预约页筛到「今晚、三脚架」时是零条，留着已选筛选项，并给出只清除时段的入口。",
-    "plain": "某个区域没有内容时，用一句话交代当前情况，并在有下一步时给出能做的操作。",
-    "when": "列表由于首次使用、筛选条件或用户清空而没有条目，读者需要知道该等、该改条件还是该添加时。",
-    "prompt": "搜索返回 0 条时保留「今晚」和「三脚架」两个筛选项，空状态显示「今晚没有可预约的三脚架」。提供「清除时段」按钮，点击只移除时段并重新查询，类别仍保持三脚架。",
+    "scene": "第一次打开“我的片单”，不冷冰冰写“暂无数据”，而是画张空电影票写着“这里收藏你想看的片子”，下面直接摆个“添加第一部电影”按钮。",
+    "plain": "比如收藏夹一件东西也没有时，告诉人「你还没收藏」，再给个去逛逛的入口。",
+    "when": "新用户刚注册还没数据、或者筛选条件太严搜出 0 条结果，怕用户一脸懵不知道下一步干嘛时。",
     "demo": {
       "type": "compare",
       "src": "demos/empty-state.js",
@@ -1189,26 +1213,27 @@
       "licenseUrl": "https://ant.design/components/empty-cn/",
       "source": "https://ant.design/components/empty-cn/",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "某个区域没有内容时，用一句话交代当前情况，并在有下一步时给出能做的操作。"
   },
   {
     "slug": "ablation",
     "zh": "消融实验",
     "en": "Ablation",
     "aliases": [
-      "拆掉一个模块对照",
-      "单项贡献对比",
-      "移除实验"
+      "去掉一条试试有没有用",
+      "提示词能删哪句",
+      "逐条拆开对比",
+      "哪条规则在起作用"
     ],
     "category": "ai",
     "tags": [
       "提示词",
       "对照"
     ],
-    "scene": "摘要系统加入检索与去重，分别关闭其中一项后，用同一组输入比较事实错误和延迟。",
-    "plain": "消融实验在控制可比条件的前提下移除或替换某个组成部分，估计该部分对结果的影响。",
-    "when": "模型同时增加多个策略，需要判断各自贡献和组合关系时使用。",
-    "prompt": "固定数据划分、评价口径和随机种子，报告完整方案及逐项移除后的差值。至少重复多轮，并说明模块交互对结论的限制。",
+    "scene": "海报提示词有五条要求。每次只删一条，尽量用同样的设置多生成几张，再看少了这条，哪些细节真的会掉。",
+    "plain": "想知道哪条规则真有用？其他都不动，只拿掉这一条，再跑一次，比一比差在哪儿。",
+    "when": "提示词或方案越堆越长、怀疑里面混了“玄学废话”，想科学精简时。",
     "demo": {
       "type": "diagram",
       "src": "demos/ablation.js",
@@ -1236,26 +1261,27 @@
       "licenseUrl": "https://arxiv.org/pdf/1706.03762",
       "source": "https://arxiv.org/pdf/1706.03762",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "消融实验在控制可比条件的前提下移除或替换某个组成部分，估计该部分对结果的影响。"
   },
   {
     "slug": "tracking-shot",
     "zh": "跟拍镜头",
     "en": "Tracking Shot",
     "aliases": [
-      "相机跟着走动的人走",
-      "和移动主体并排拍",
-      "边移动边把主体留在画里"
+      "镜头跟着人走",
+      "边走边拍",
+      "一路跟过去",
+      "贴身跟拍"
     ],
     "category": "camera",
     "tags": [
       "运镜",
       "走位"
     ],
-    "scene": "配钥匙的师傅推着小车穿过市场，镜头沿摊位外侧并行，手一直留在画内，摊牌依次从身后经过。",
-    "plain": "摄影机随运动中的主体移动，让主体在画面里的位置或大小按预定关系保持或变化。",
-    "when": "需要在主体走动时持续看清它的动作，并交代它沿途经过了哪些地点时。",
-    "prompt": "小车沿直线走 6 米，用时约 6 秒。摄影机在车旁 1.8 米处同向同速移动，以手和把手为构图基准保持在画面中间三分之一，两块固定摊牌依次滑过背景。",
+    "scene": "女孩穿过热闹的夜市找朋友，镜头一直跟在她侧后方，陪着她钻过人群、路过一个个小吃摊。",
+    "plain": "人往前走，相机也跟着走，一路拍下他经过的地方。",
+    "when": "想让观众像跟在主角身边一样，一路看清他干了啥、穿过了哪些地方时。",
     "related": [
       "dolly-in-out",
       "leading-lines"
@@ -1278,26 +1304,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "source": "https://unsplash.com/photos/a-skateboarder-films-a-runner-on-a-bridge-zzPWV4g_sWw",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "摄影机随运动中的主体移动，让主体在画面里的位置或大小按预定关系保持或变化。"
   },
   {
     "slug": "golden-hour",
     "zh": "黄金时刻",
     "en": "Golden Hour",
     "aliases": [
-      "趁日出后太阳还很低时拍",
-      "等日落前那段暖色斜光",
-      "用贴近地平线的阳光拉出长影"
+      "日落前的金光",
+      "夕阳把影子拉长",
+      "清晨暖洋洋的斜光",
+      "逆光拍照最好看的时间"
     ],
     "category": "lighting",
     "tags": [
       "自然光",
       "人像"
     ],
-    "scene": "落日前，晒网场的太阳从网架侧面掠过去，地上细小的网结影子一路拖到湿地边。",
-    "plain": "日出后或日落前太阳贴近地平线的一段时间。晴朗时常见偏暖的低角度直射光和较长的影子。",
-    "when": "要借自然光在较低角度照出表面纹理，并把长影收进构图时。",
-    "prompt": "选西侧开阔的晒网场，在晴天且太阳高度约 4° 时开拍。让网架受侧光，锁定白平衡为 5600 K，曝光保住网线高光。画面同时可见偏暖的受光网结和斜伸入前景的长影。",
+    "scene": "日落前在河边散步，斜阳把栏杆和行人的头发染成金色，脚边的影子拉到路的另一侧。",
+    "plain": "日出后或日落前那段时间，太阳低低地斜着照，光常是暖的，影子也拉得很长。",
+    "when": "想在日出后或日落前拍到偏暖的斜光和长影子时。",
     "related": [
       "rim-light",
       "leading-lines"
@@ -1320,26 +1347,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "source": "https://unsplash.com/photos/two-people-stand-under-an-illuminated-bridge-at-sunset-PZ59dfOf1hw",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "日出后或日落前太阳贴近地平线的一段时间。晴朗时常见偏暖的低角度直射光和较长的影子。"
   },
   {
     "slug": "leading-lines",
     "zh": "引导线",
     "en": "Leading Lines",
     "aliases": [
-      "让线条把眼睛带过去",
-      "用现场边线指向主体",
-      "顺着画面里的线找到重点"
+      "顺着路看过去",
+      "用线条指向主角",
+      "走廊延伸感",
+      "把目光带过去"
     ],
     "category": "composition",
     "tags": [
       "构图",
       "视线"
     ],
-    "scene": "清晨空的卸货区里，两道地面车辙从画面下缘伸向远处唯一敞开的铁门。",
-    "plain": "利用画面里连续或排列成线的边缘、纹路和光带，把视线带到指定位置。",
-    "when": "主体在远处占画幅较小，需要借现场已有线条让观众容易找到它时。",
-    "prompt": "把机位压到离地约 40 厘米，让两道车辙从画面下缘左右两侧进入，向远处开门的位置收拢。左右挪机位直到门洞落在两条线的收拢处，取景内避开另一组更显眼的地面标线。",
+    "scene": "拍隧道尽头站着的人，蹲低机位让两侧墙脚线从画面底角一路斜着收拢到他脚边，大家一眼就能锁定他。",
+    "plain": "画面里的路、栏杆或者地砖像在指路。眼睛顺着它们看过去，最后看到你想让人看的东西。",
+    "when": "主角在远处显得很小、怕观众一眼找不到时，借现场的线条给眼睛修一条“引导道”。",
     "related": [
       "rule-of-thirds",
       "negative-space"
@@ -1362,26 +1390,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "source": "https://unsplash.com/photos/silhouette-of-person-walking-out-from-tunnel-during-daytime-RXWgx93tz8w",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "利用画面里连续或排列成线的边缘、纹路和光带，把视线带到指定位置。"
   },
   {
     "slug": "skeleton-screen",
     "zh": "骨架屏",
     "en": "Skeleton Screen",
     "aliases": [
-      "先露出页面轮廓",
-      "用灰块占住内容位",
-      "内容到齐就地替换"
+      "加载时的灰色占位块",
+      "别显示大白屏",
+      "先露出卡片轮廓",
+      "微信小红书加载灰框"
     ],
     "category": "motion",
     "tags": [
       "加载",
       "列表"
     ],
-    "scene": "社区食堂菜单页先出现日期栏、菜品名字轮廓和右侧价格位，接口返回后各行就地换成当天菜品。",
-    "plain": "数据回来前先摆出和真实内容轮廓相近的占位块，让人提前看见页面结构。",
-    "when": "列表或详情的主要布局已知，但正文、图片或数值要等异步请求时。",
-    "prompt": "菜单请求超过 150 ms 时显示 4 行静态占位，行高 56 px，文字和价格块对齐真实列。数据返回后按行替换，首行和价格列保持原坐标。失败时移除占位并显示重试入口。",
+    "scene": "刷外卖软件时网有点卡，屏幕上先出现灰色头像圆圈和几条灰色横杠，半秒后直接原地替换成商家图片和店名。",
+    "plain": "内容还在加载，就先用灰块占住图片和文字的位置。等真的内容来了，再把灰块换掉。",
+    "when": "页面布局早就固定好了，但图片和文字要等服务器传过来，不想让用户觉得卡死了时。",
     "related": [
       "empty-state",
       "shared-element-transition"
@@ -1404,26 +1433,27 @@
       "licenseUrl": "https://github.com/mui/material-ui/blob/master/LICENSE",
       "source": "https://mui.com/material-ui/react-skeleton/",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "数据回来前先摆出和真实内容轮廓相近的占位块，让人提前看见页面结构。"
   },
   {
     "slug": "glassmorphism",
     "zh": "毛玻璃",
     "en": "Glassmorphism",
     "aliases": [
-      "透一点又把背景磨糊",
-      "给浮层加磨砂感",
-      "隔着面板还能看见底图"
+      "磨砂玻璃感",
+      "半透明背景糊一层",
+      "透出底下的颜色",
+      "苹果控制中心质感"
     ],
     "category": "typography",
     "tags": [
       "材质",
       "弹层"
     ],
-    "scene": "壁画修复照片上浮出标注工具条，壁画的色块隔着面板仍可见，墙面纹理退到工具文字后面。",
-    "plain": "用半透明填色和对下方内容的模糊，让浮层有磨砂玻璃的观感。",
-    "when": "浮层需要和底图保持空间关联，而底图只需留下颜色和大轮廓时。",
-    "prompt": "在壁画工具条上使用 backdrop-filter: blur(12px)，叠白色填充，初始不透明度设为 84%。在高明暗底图上验证边缘有可见柔化、工具标签对比度至少 4.5:1。滤镜不可用时用同色实底。",
+    "scene": "音乐播放器里拉起菜单栏，能隐约透过半透明面板看到底下专辑封面的蓝色，但封面的杂乱纹路被磨糊了，歌名一目了然。",
+    "plain": "像隔着磨砂玻璃看后面，底下的颜色还透得出来，但细节看不清；玻璃上面的字照样清楚。",
+    "when": "工具栏或菜单盖在花花绿绿的封面图上面，既想留住背景色调的氛围，又要保证菜单字看得清时。",
     "related": [
       "bento-grid",
       "visual-hierarchy"
@@ -1446,26 +1476,27 @@
       "licenseUrl": "https://learn.microsoft.com/en-us/legal/termsofuse",
       "source": "https://learn.microsoft.com/en-us/windows/apps/design/style/acrylic",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "用半透明填色和对下方内容的模糊，让浮层有磨砂玻璃的观感。"
   },
   {
     "slug": "stack-trace",
     "zh": "报错堆栈",
     "en": "Stack Trace",
     "aliases": [
-      "函数调用链",
-      "异常路径",
-      "报错经过哪些函数"
+      "报错那一大串行号",
+      "哪里调错了",
+      "顺着报错往回找",
+      "控制台红字怎么看"
     ],
     "category": "code",
     "tags": [
       "调试",
       "报错"
     ],
-    "scene": "发票导出器抛出日期解析异常，堆栈显示异常在地区格式转换时被包装。",
-    "plain": "异常堆栈记录错误发生时的调用帧，可据此追到触发点及其调用路径。",
-    "when": "只看到上层失败提示、还需要定位错误源头时，结合异常链与对应版本的源代码查栈。",
-    "prompt": "解读这段堆栈并找出底层异常与首个相关业务帧，标明文件和行号。结合对应版本的符号信息说明触发条件，区分观测与推断。",
+    "scene": "片单页打开就白屏。沿着报错清单找回自己的代码，看到它把一个空值交给了只认识文字的函数。",
+    "plain": "报错时，程序会列一张「谁叫谁来干活」的清单。顺着它查，能看到事情是怎么一路走到报错那一行的。",
+    "when": "网页突然白屏或脚本报错，控制台刷出一堆文件名和行号、不知道先看哪一行时。",
     "related": [
       "environment-variable",
       "api"
@@ -1488,26 +1519,27 @@
       "licenseUrl": "/assets/refs/stack-trace-source.html",
       "source": "/assets/refs/stack-trace-source.html",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "异常堆栈记录错误发生时的调用帧，可据此追到触发点及其调用路径。"
   },
   {
     "slug": "wireframe",
     "zh": "线框图",
     "en": "Wireframe",
     "aliases": [
-      "用方框画页面骨架",
-      "先摆出内容和按钮的位置",
-      "用草图试页面结构"
+      "先画个页面草图",
+      "用方框占个位",
+      "先定布局再挑颜色",
+      "毛坯原型图"
     ],
     "category": "product",
     "tags": [
       "布局",
       "草图"
     ],
-    "scene": "校园失物招领改版前，管理员拿着灰阶草图比较「申请认领」在照片下方还是物品摘要旁更容易找到。",
-    "plain": "用方块、简短标签和占位线画出页面骨架，先把内容位置、顺序和关键操作说清楚。",
-    "when": "内容和操作已经有初步想法，需要先验证它们放在哪里、怎样串起来时。",
-    "prompt": "画一张 390 × 844 px 灰阶失物详情线框，包括照片占位、拾获地点、登记时间和「申请认领」。再复制一版，只移动认领按钮。两版都标出首屏边界和点击后的页面，让 3 位同学各自指出认领入口。",
+    "scene": "做手机订票页之前，先用灰白框画张草图：上半屏放座位图、底下放票价和付款键，大家确认顺手了再去美化。",
+    "plain": "先画一张页面草图，看看标题、图片和按钮摆哪儿。不急着挑颜色或画细节。",
+    "when": "刚有产品想法、准备和队友或 AI 确认页面结构和按钮位置，不想把时间浪费在调配色上时。",
     "related": [
       "empty-state",
       "visual-hierarchy"
@@ -1530,26 +1562,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "source": "https://unsplash.com/photos/a-person-writing-on-a-piece-of-paper-next-to-a-keyboard-Cg60_WXjvC4",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "用方块、简短标签和占位线画出页面骨架，先把内容位置、顺序和关键操作说清楚。"
   },
   {
     "slug": "context-window",
     "zh": "上下文窗口",
     "en": "Context Window",
     "aliases": [
-      "单轮可读取的内容上限",
-      "上下文容量",
-      "输入输出记号预算"
+      "AI 一次能看多少字",
+      "聊太长忘了前面",
+      "资料太长装不下",
+      "对话记忆上限"
     ],
     "category": "ai",
     "tags": [
       "对话",
       "长文"
     ],
-    "scene": "合同差异比较要读两份合同和多次工具输出，先挑出涉及同一条款的片段并保留出处。",
-    "plain": "上下文窗口是模型单次处理请求可容纳的记号总量，通常要同时给输入与生成留出空间。",
-    "when": "长文档、聊天历史和工具结果挤占预算，重要线索开始被裁剪时使用。",
-    "prompt": "按可用上下文为规则、证据和输出分别预留记号。优先保留与问题相关的原文与引用位置，超过预算时记录裁剪范围。",
+    "scene": "一口气贴了十几章小说再问第一章埋的伏笔，如果超出了上下文窗口，AI 可能早就把第一章“挤出脑子”了，得先分段整理清单。",
+    "plain": "AI 一次能放在桌上处理的材料有限，聊天记录、文档和它要写的回答都要占地方。太长时，不一定还能看到每段旧内容。",
+    "when": "要让 AI 读超长剧本、整本合同或聊了上百轮时，心里先估算装不装得下、要不要分段处理。",
     "related": [
       "ablation"
     ],
@@ -1571,26 +1604,27 @@
       "licenseUrl": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
       "source": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "上下文窗口是模型单次处理请求可容纳的记号总量，通常要同时给输入与生成留出空间。"
   },
   {
     "slug": "rack-focus",
     "zh": "移焦",
     "en": "Rack Focus",
     "aliases": [
-      "把清楚的地方从近处换到远处",
-      "让两个距离上的对象先后清楚",
-      "一镜之内手动换焦点"
+      "先看近处再看远处",
+      "焦点挪过去",
+      "前后轮流变清楚",
+      "换个地方对焦"
     ],
     "category": "camera",
     "tags": [
       "焦点",
       "拍摄"
     ],
-    "scene": "检票亭里，前景被擦去座位号的纸票先清楚，焦点随后移向玻璃后突然抬眼的检票员。",
-    "plain": "在同一镜头里转动对焦环或驱动对焦马达，让原本清晰的人物退虚，把清晰度交给另一景深位置的对象。",
-    "when": "两个对象分处前后，想在一个完整画面中先交代原因、再让观众看到反应时。",
-    "prompt": "锁定相机和构图，用全画幅 50 mm、f/2，分别在 0.8 米的票面和 2.5 米的检票员眼睛标好焦点。票面清楚 2 秒后，用 0.8 秒平顺转焦到眼睛并停 2 秒。近、远对象轮流清楚，机位不动。",
+    "scene": "站台上，画面先让你看清手里的火车票，接着票变模糊，远处刚进站的列车车头突然变清楚。",
+    "plain": "刚才看得清手里的车票，下一秒车票糊了，远处的火车清楚了。两下都在同一个镜头里。",
+    "when": "同一个画面里一前一后藏着两条线索，想不切镜头、直接把观众视线从 A 引到 B 时。",
     "related": [
       "shallow-depth-of-field"
     ],
@@ -1613,26 +1647,27 @@
       "licenseUrl": "https://nps.nikonimaging.com/technical_info/technical_solutions/d850_tips/useful/focus_stacking/",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "在同一镜头里转动对焦环或驱动对焦马达，让原本清晰的人物退虚，把清晰度交给另一景深位置的对象。"
   },
   {
     "slug": "long-take",
     "zh": "一镜到底",
     "en": "Long Take",
     "aliases": [
-      "整段动作连续拍下来",
-      "中途不断开地拍完",
-      "让一个镜头覆盖完整走位"
+      "一路拍下去",
+      "中间别切镜头",
+      "一口气拍完",
+      "不剪辑连续拍"
     ],
     "category": "camera",
     "tags": [
       "长镜头",
       "连续拍摄"
     ],
-    "scene": "镜头跟着一件湿雨衣从剧场后台往前走，经过擦水、补扣和交接，直到演员穿上它推门上场。",
-    "plain": "让一个镜头持续覆盖相对长的一段动作或走位，观众能连续看到时间和空间怎样推进。",
-    "when": "过程的连贯性本身值得看清，比如几个人如何在同一空间里接力完成一次操作时。",
-    "prompt": "连续录制约 35 秒。开头收进挂钩上的湿雨衣，跟到工作台拍擦水补扣，随交接转向演员，演员推门时停止。成片无切点，交接双手和最后的门槛都在画内。",
+    "scene": "跟着面包师端起揉好的面团，一路穿过后厨、绕过同事、拉开门送进烤炉，中间一秒不切。",
+    "plain": "比如跟着人从进门拍到坐下，从头到尾中间不切一下。",
+    "when": "想保留真实的时间流逝感，或者秀一段行云流水的连续动作、让人看清空间怎么连起来时。",
     "related": [
       "tracking-shot"
     ],
@@ -1655,26 +1690,27 @@
       "licenseUrl": "https://commons.wikimedia.org/wiki/File:Blacksmith_Scene_(1893).webm#Licensing",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "让一个镜头持续覆盖相对长的一段动作或走位，观众能连续看到时间和空间怎样推进。"
   },
   {
     "slug": "match-cut",
     "zh": "匹配剪辑",
     "en": "Match Cut",
     "aliases": [
-      "用同形物件接到下一个镜头",
-      "对准画面位置直接切过去",
-      "让前后两个镜头的动作接上"
+      "两个圆接在一起",
+      "相似形状转场",
+      "动作无缝衔接",
+      "丝滑切场景"
     ],
     "category": "camera",
     "tags": [
       "转场",
       "剪辑"
     ],
-    "scene": "配电室的圆形电流表切到盐田边的圆形筛盘，两个圆在画面里几乎压在同一个位置，背景一下从室内换到室外。",
-    "plain": "把两个镜头切在形状、画面位置或动作等线索相吻合的时刻，让观众顺着同一线索跨到新场景。",
-    "when": "两处地点或两个时间段要直接跳接，希望观众靠一个熟悉的图形或动作立刻接上时。",
-    "prompt": "分别正拍电流表、俯拍筛盘，两个圆心都对齐画面中心，外径都占画面宽约 32%。剪辑时用叠帧对齐圆心和外缘，再用硬切，回放时圆的落点和大小保持稳定，背景一帧内换掉。",
+    "scene": "墙上的圆形挂钟一帧切成旋转的黑胶唱片，圆的位置和大小几乎重合，场景瞬间从白天客厅切到深夜书房。",
+    "plain": "上一秒是圆挂钟，下一秒切到同样位置的黑胶唱片。画面换了，那个圆还接得上。",
+    "when": "要在两个八竿子打不着的地点或时间之间直接跳转，又不想让观众觉得切得太生硬时。",
     "related": [
       "beat-sync"
     ],
@@ -1697,26 +1733,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "把两个镜头切在形状、画面位置或动作等线索相吻合的时刻，让观众顺着同一线索跨到新场景。"
   },
   {
     "slug": "j-cut-l-cut",
     "zh": "J 剪辑与 L 剪辑",
     "en": "J-Cut & L-Cut",
     "aliases": [
-      "先听到下一幕再看到它",
-      "画面换了上一句还在继续",
-      "把声音切点和画面切点错开"
+      "声音先来画面后到",
+      "画面换了声音还在",
+      "声画错开切",
+      "自然过渡不生硬"
     ],
     "category": "camera",
     "tags": [
       "声音",
       "剪辑"
     ],
-    "scene": "还在拍空走廊时先听见制冰机落冰，画面才切进后厨。师傅画外讲完半句时，画面已经切到他手上渐满的冰盒。",
-    "plain": "让声音与画面在不同时间切换。下个镜头的声音先进入是 J 剪辑，上个镜头的声音跨过画面切点继续是 L 剪辑。",
-    "when": "要让观众提前听见下一处环境，或希望离开说话人的画面后还听清他的最后一句时。",
-    "prompt": "剪走廊到后厨时，将落冰声铺到画面切点前 0.6 秒，做成 J 剪辑。剪师傅到冰盒特写时，把原对白留到画面切点后 0.8 秒，做成 L 剪辑。回放能先听冰响再见后厨，看到冰盒时仍听清旧镜头的句尾。",
+    "scene": "镜头还在拍安静的走廊，耳边已经先传来琴声，半秒后才切进琴房（J 剪）；切回走廊后，最后一个琴音还在空气里飘半秒才淡出（L 剪）。",
+    "plain": "还没切进琴房，就先听到琴声，是 J 剪；已经切出琴房，琴声还响着，是 L 剪。",
+    "when": "不想每次切镜头都“啪”一下音画一起断掉，想用声音提前勾人进下一幕，或留点余韵时。",
     "related": [
       "match-cut",
       "beat-sync"
@@ -1740,26 +1777,27 @@
       "source": "https://support.apple.com/en-ae/guide/final-cut-pro/ver1632d82c/mac",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "让声音与画面在不同时间切换。下个镜头的声音先进入是 J 剪辑，上个镜头的声音跨过画面切点继续是 L 剪辑。"
   },
   {
     "slug": "volumetric-light",
     "zh": "丁达尔光",
     "en": "Volumetric Light / God Rays",
     "aliases": [
-      "让空气里的光束显出来",
-      "用薄雾勾出光走过的路",
-      "让光从缝隙里打成可见的束"
+      "空气里一道道光柱",
+      "树林里的耶稣光",
+      "光有了形状",
+      "穿过窗户的光束"
     ],
     "category": "lighting",
     "tags": [
       "雾气",
       "光束"
     ],
-    "scene": "暗下来的植物温室里，检修灯穿过三格遮阳板，在潮湿空气里留下三道斜着伸向过道的光束。",
-    "plain": "空气中的雾滴或微粒把一部分光散射向镜头，使光穿过空气的路径呈现为可见的光束。",
-    "when": "希望观众直接看见光从哪里进入、穿过多深的空间，或被哪段结构截断时。",
-    "prompt": "压暗温室背景，保留均匀薄雾，把窄束灯放到带三条等宽缝的遮板后。机位从光轴侧面约 60° 拍摄，固定曝光并保住束内层次。成片能数清三束光，每束之间有暗缝，过道仍可辨认。",
+    "scene": "清晨带点薄雾的松树林里，阳光从树叶缝隙里斜斜洒下来，空中挂着一道道清晰明亮的光束。",
+    "plain": "平时只看见灯照亮了哪儿。有雾时，连光从哪儿穿过去都看得见，像一道道光柱。",
+    "when": "想让画面瞬间有仙气、神圣感或厚重氛围，让观众一眼看出光是从哪儿射进来的时。",
     "related": [
       "golden-hour"
     ],
@@ -1781,26 +1819,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "source": "https://unsplash.com/photos/sunbeams-pierce-through-fog-over-a-misty-forest-ZWWiV3nkG5k",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "空气中的雾滴或微粒把一部分光散射向镜头，使光穿过空气的路径呈现为可见的光束。"
   },
   {
     "slug": "low-key-lighting",
     "zh": "低调布光",
     "en": "Low-key Lighting",
     "aliases": [
-      "让大半画面压在暗处",
-      "只给关键部位一小块亮光",
-      "少补光把阴影留深"
+      "大半画面藏在暗处",
+      "只照亮一小块",
+      "暗调高级感",
+      "悬疑氛围打光"
     ],
     "category": "lighting",
     "tags": [
       "阴影",
       "明暗"
     ],
-    "scene": "夜班钟表匠把发条托到眼前，桌边只读得到受光的指节与发条，后排工具柜沉在暗处。",
-    "plain": "用有限的主光和很弱的补光，把大部分画面留在低亮度，只让少量受光区域清晰显出。",
-    "when": "需要观众先看到一处决定性的表情或手部动作，周围环境只交代最低限度的信息时。",
-    "prompt": "用带蜂巢的柔光灯从左前侧约 60° 照手和发条，主光以发条纹理可辨为准曝光。右侧用黑布吸收反光，把工具柜移出光束，使画面亮部集中在指节和发条，工具柜只隐约可见。",
+    "scene": "深夜书房里只亮一盏台灯，画面只看清修表匠半边脸和手里的怀表，身后的房间全沉进浓重的阴影里。",
+    "plain": "故意让画面大部分是暗的，只照亮想让人看的地方，比如半张脸或一双手。",
+    "when": "拍夜戏、悬疑片或高端深色产品，想藏住杂乱环境、死死锁住观众目光时。",
     "related": [
       "rembrandt-lighting"
     ],
@@ -1822,26 +1861,27 @@
       "licenseUrl": "https://www.lacma.org/about/contact-us/terms-use",
       "source": "https://collections.lacma.org/object/30854",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "用有限的主光和很弱的补光，把大部分画面留在低亮度，只让少量受光区域清晰显出。"
   },
   {
     "slug": "bokeh",
     "zh": "焦外光斑",
     "en": "Bokeh",
     "aliases": [
-      "把远处小灯虚成光斑",
-      "看失焦亮点散成什么形状",
-      "让背景亮点化作柔圆的点"
+      "远处灯光变成光斑",
+      "背景灯光化开",
+      "夜景圆光斑",
+      "背景虚化灯泡"
     ],
     "category": "composition",
     "tags": [
       "背景",
       "镜头"
     ],
-    "scene": "橱窗里对准二手小提琴的琴码，远处自行车灯散成几枚柔圆光斑，灯本身的外壳已经看不见。",
-    "plain": "焦外成像的特征在点光源上尤其容易辨认。点光源虚化成光斑后，形状、边缘软硬和亮度分布会随镜头、光圈和画面位置而变。",
-    "when": "背景有细碎高光，想让它们在失焦后形成可控的点状纹理时。",
-    "prompt": "全画幅用 85 mm、f/1.8，对焦在约 1.5 米处的琴码。把三盏小点灯放在琴码后至少 4 米，分开放在画面中部附近，降低灯亮度至光斑边缘可见。回放时琴码细纹清楚，背景出现三枚彼此分离的近圆光斑。",
+    "scene": "晚上在夜市拍摊主，焦点对准他的眼睛，身后挂着的一排小灯泡全都化成了暖黄色、软乎乎的小圆光斑。",
+    "plain": "拍夜景时对准人脸，远处看不清的小灯变成一团团亮斑。它们也可能是椭圆或多边形，不总是圆的。",
+    "when": "拍夜景人像或街头视频，想让人物清楚、背后又有一片温柔梦幻的灯光气氛时。",
     "related": [
       "shallow-depth-of-field",
       "rack-focus"
@@ -1864,26 +1904,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "source": "https://unsplash.com/photos/blurred-festive-lights-with-bokeh-effect-f12aX2NE2SY",
       "fetched": "2026-12-06"
-    }
+    },
+    "definition": "焦外成像的特征在点光源上尤其容易辨认。点光源虚化成光斑后，形状、边缘软硬和亮度分布会随镜头、光圈和画面位置而变。"
   },
   {
     "slug": "isometric",
     "zh": "等距视角",
     "en": "Isometric",
     "aliases": [
-      "同样大的物件放远也不缩小",
-      "让三条方向用相同缩短比例",
-      "斜俯看还能同时看清顶和两侧"
+      "斜看小模型",
+      "远近一样大",
+      "纪念碑谷视角",
+      "微缩立体房间"
     ],
     "category": "composition",
     "tags": [
       "投影",
       "空间"
     ],
-    "scene": "社区雨水花园用等距图交代屋檐集水、沉淀箱和下沉绿地，画面近处和远处的同款集水箱大小一致。",
-    "plain": "用正交投影让空间三条轴的等长线段投影后仍等长，三轴正向彼此成 120°，平行边在画面上保持平行。",
-    "when": "要同时展示平面布局和高低结构，还要让不同位置的同尺寸模块看起来一样大时。",
-    "prompt": "用正交相机对准雨水花园模型，方位角相对水平坐标轴设 45°，俯视角设 35.264°。让两组水平边在屏幕上与水平线各成约 30°，竖边朝上。用近远两只同尺寸集水箱验证投影尺寸相同、同向边平行。",
+    "scene": "把露营地画成一只斜着看的微缩沙盘模型，近处和远处两顶同款帐篷画得一样大，路线和帐篷位置一目了然。",
+    "plain": "像斜着看一个积木房间，能看到顶和两面墙。同样大的东西放得再远，画出来也不会缩小。",
+    "when": "画房间布局、园区导览图或游戏地图，既想有立体感，又想让人一眼看清各处真实尺寸比例时。",
     "related": [
       "bento-grid"
     ],
@@ -1910,26 +1951,27 @@
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "用正交投影让空间三条轴的等长线段投影后仍等长，三轴正向彼此成 120°，平行边在画面上保持平行。"
   },
   {
     "slug": "anticipation",
     "zh": "预备动作",
     "en": "Anticipation",
     "aliases": [
-      "动作前先蓄一下力",
-      "先往反方向让一点",
-      "先给个动作预告"
+      "先蓄一下力",
+      "起跳前先蹲一下",
+      "先往反方向缩一点",
+      "动作太突兀"
     ],
     "category": "motion",
     "tags": [
       "动画",
       "蓄力"
     ],
-    "scene": "绘图工具里点击收起抽屉，抽屉先向外松开一点，接着滑进右侧边栏。",
-    "plain": "在主要动作前插入一个能预告发力方向或动作性质的短动作，常见做法是先向反方向移动一点。",
-    "when": "主动作很快、幅度很大，观众需要提前读懂下一步会发生什么时。",
-    "prompt": "点击收起后，右侧抽屉先向左移动 5 px，耗时 70 ms，再在 200 ms 内向右撤至屏外。首帧到起滑期间不得先淡出，录屏逐帧能看到向左再向右的方向变化。",
+    "scene": "动画里一颗小球要跳上窗台，先往下轻轻压扁蓄个力，再猛地弹上去；或者侧边栏收起前先微微往外探一下，再顺滑缩回去。",
+    "plain": "人跳起来之前先蹲一下。这个小动作让你提前知道，他接下来要往上跳。",
+    "when": "界面元素要突然弹出、飞走或收起，直接动显得太生硬、吓人一跳时。",
     "related": [
       "overshoot-spring"
     ],
@@ -1952,7 +1994,8 @@
       "licenseUrl": "https://www.nga.gov/artworks/166660-plate-number-163-jumping-standing-broad-jump",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "在主要动作前插入一个能预告发力方向或动作性质的短动作，常见做法是先向反方向移动一点。"
   },
   {
     "slug": "micro-interaction",
@@ -1960,18 +2003,18 @@
     "en": "Micro-interaction",
     "aliases": [
       "点一下立刻有回应",
-      "在原位置确认操作",
-      "用小反馈交代状态"
+      "按完看得出来成功没",
+      "点赞小心心动画",
+      "开关反馈"
     ],
     "category": "motion",
     "tags": [
       "按钮",
       "反馈"
     ],
-    "scene": "值班人员复制交接码后，原地出现勾号和「已复制」，再恢复复制按钮，屏幕阅读器也读到结果。",
-    "plain": "围绕一次很小的操作给出即时反馈，并让用户看得出操作进行到哪一步。",
-    "when": "一个动作会改变状态，而结果不会通过跳页或正文变化自然显现时。",
-    "prompt": "按下复制按钮时缩到 0.96 倍，松开后在 100 ms 内复位。剪贴板写入成功才切为勾号和「已复制」，保留 1.2 s 并播报一次。写入失败时显示「复制失败，重试」，按钮宽度始终固定。",
+    "scene": "点一下“复制邀请码”，按钮轻轻缩一下，文字立刻变成“✓ 已复制”，过一秒再变回原样，心里立马踏实。",
+    "plain": "点完一个小按钮，页面马上让你知道发生了什么。比如点复制，按钮就显示「已复制」。",
+    "when": "某个小操作不会跳转新页面，怕用户点了不知道生效没有、忍不住狂点时。",
     "related": [
       "state"
     ],
@@ -1994,26 +2037,27 @@
       "source": "https://getbootstrap.com/docs/5.3/forms/checks-radios/#switches",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "围绕一次很小的操作给出即时反馈，并让用户看得出操作进行到哪一步。"
   },
   {
     "slug": "scroll-driven-animation",
     "zh": "滚动驱动动画",
     "en": "Scroll-driven Animation",
     "aliases": [
-      "滚到哪儿就播到哪儿",
-      "用滚动位置控制画面",
-      "往回滚就倒回去"
+      "滑多少动多少",
+      "往回滑就倒放",
+      "滚轮控制动画进度",
+      "苹果官网滚动效果"
     ],
     "category": "motion",
     "tags": [
       "滚动",
       "进度"
     ],
-    "scene": "分拣线剖面旁的说明随页面下移，包裹标记沿输送带从扫码口走向称重区，停住页面时标记也停住。",
-    "plain": "让滚动位置直接决定动画播到哪一帧，上下滚动就能在同一段动作里前进和倒退。",
-    "when": "内容需要随阅读位置逐步揭示，读者也应能回滚检查前一步时。",
-    "prompt": "让 800 px 的滚动区间线性映射到包裹沿路径的 0%–100% 进度。相对起点滚动 200、400、600 px 时，标记分别位于路径的四分之一、一半和四分之三。停止滚动后画面停住，回滚到 200 px 时恢复同一位置。",
+    "scene": "在一页耳机介绍里，往下滑，耳机外壳就一层层拆开；往上滑，零件就跟着装回去。",
+    "plain": "网页上的动画跟着你滑：向下滑就往前演，手停下来它也停，往回滑就倒着走。",
+    "when": "做产品介绍页、长图文游记，想让读者自己掌控节奏、边滑边看变化过程时。",
     "related": [
       "parallax"
     ],
@@ -2036,26 +2080,27 @@
       "source": "https://developer.chrome.com/docs/css-ui/scroll-driven-animations#demo_reading_progress_indicator",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "让滚动位置直接决定动画播到哪一帧，上下滚动就能在同一段动作里前进和倒退。"
   },
   {
     "slug": "beat-sync",
     "zh": "卡点",
     "en": "Beat Sync",
     "aliases": [
-      "动作落在鼓点上",
-      "踩着拍子切镜头",
-      "让重音和画面同时到"
+      "踩着鼓点切画面",
+      "跟着音乐节拍换镜头",
+      "重音一响就切换",
+      "卡点视频"
     ],
     "category": "motion",
     "tags": [
       "音乐",
       "节拍"
     ],
-    "scene": "陶艺短片用三次鼓击依次接住摔泥、落轮和成品定格，每一下都发生在那个动作最有力度的画面上。",
-    "plain": "把切镜、撞击或字卡落位等可见动作对准音乐的拍点或重音。",
-    "when": "镜头需要跟着一段已经选定的音乐走，并让观众听到重拍时也看到变化时。",
-    "prompt": "在 30 fps 时间线上，以波形起音标出 0.50 s、1.00 s、2.00 s 三个鼓点，分别对齐泥团触台帧、转盘切入帧、成品定格首帧。对齐误差不超过一帧，前导动作可以提前。",
+    "scene": "剪一段旅行 vlog 混剪，背景音乐每响起一声“咚”的重鼓点，画面就刚好切到下一座城市的风景。",
+    "plain": "音乐「咚」一下，画面正好换一张，或者人物正好踩下去。画面跟鼓点踩到一起，就是卡点。",
+    "when": "剪节奏感强的混剪、预告片或产品快闪视频，想让画面和音乐严丝合缝、一眼抓人时。",
     "related": [
       "match-cut"
     ],
@@ -2082,26 +2127,27 @@
       "source": "https://helpx.adobe.com/premiere/mobile/audio-editing/use-beat-detection-for-music-synced-edits.html",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "把切镜、撞击或字卡落位等可见动作对准音乐的拍点或重音。"
   },
   {
     "slug": "color-60-30-10",
     "zh": "60-30-10 配色",
     "en": "60-30-10 Rule",
     "aliases": [
-      "六成铺底三成补一成点亮",
-      "用色按面积分主次",
-      "把亮色留给少数重点"
+      "颜色怎么分配面积",
+      "主色辅色点缀色比例",
+      "配色太花怎么救",
+      "留一点跳色提亮"
     ],
     "category": "typography",
     "tags": [
       "色彩",
       "面积"
     ],
-    "scene": "夜间市集的电子导览用墨蓝铺底、浅灰区分摊位块，荧黄集中标出入口和当前位置。",
-    "plain": "按可见面积粗分三类用色，约六成铺底、三成补充、最后一成用来强调。",
-    "when": "界面或平面版式需要同时建立统一色调、区分内容区域和突出少数信息时。",
-    "prompt": "为 900 × 600 px 导览板使用墨蓝 #17253B、浅灰 #E2E8F0 和荧黄 #D8FF45。按主填色统计面积，目标约为 60%、30%、10%，每类容许偏差 5 个百分点。荧黄只出现在入口和当前位置相关区域。",
+    "scene": "烘焙店价目牌：60% 米白色铺底，30% 墨绿色做分类标题和边框，最后只用 10% 亮橘色标出“今日特价”。",
+    "plain": "用一种颜色铺大面，第二种颜色分出小块，最抢眼的颜色只点几处。大概按六成、三成、一成分就好。",
+    "when": "选好了两三个好看的颜色，但一上画面就觉得又花又刺眼、不知道谁该占多少面积时。",
     "related": [
       "visual-hierarchy"
     ],
@@ -2124,26 +2170,27 @@
       "licenseUrl": "https://unsplash.com/license",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "按可见面积粗分三类用色，约六成铺底、三成补充、最后一成用来强调。"
   },
   {
     "slug": "letter-spacing",
     "zh": "字距",
     "en": "Letter-spacing / Tracking",
     "aliases": [
-      "把每个字之间拉开一点",
-      "统一收紧字与字的空隙",
-      "调一整段字的疏密"
+      "字挤在一起",
+      "字与字之间拉开点",
+      "英文标题排松点",
+      "调字间距"
     ],
     "category": "typography",
     "tags": [
       "文字",
       "排版"
     ],
-    "scene": "仓库货架牌上的 A12 在远处容易糊成一块，把标牌编号略微放松，管理员从通道另一端也能辨认。",
-    "plain": "在一段文字的相邻字符之间统一加空或收紧，改变整段字的疏密。",
-    "when": "短标题、全大写标签或编号的字符挤成一团，或者散到难以看成一个词时。",
-    "prompt": "将货架号 A12 设为 32 px 等宽字体，原版字距为 0，新版统一增加至 0.08em。保持左边界和内边距一致，以 100% 比例打印并比对两版，相邻字符间距增加约 0.68 mm，再从 3 m 处逐字辨认。",
+    "scene": "海报上的英文大标题“ORBIT”原版挤成一坨，不改字号、只把字距稍微拉开一点，瞬间有了美术馆展览的高级感。",
+    "plain": "同一行里，把字和字拉开一点或靠近一点，说的是字距。它不管上下两行离多远。",
+    "when": "短标题、全大写英文词或货架编号挤成一团不好认，或者散得不像一个词时。",
     "related": [
       "line-height"
     ],
@@ -2166,26 +2213,27 @@
       "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing#examples",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "在一段文字的相邻字符之间统一加空或收紧，改变整段字的疏密。"
   },
   {
     "slug": "state",
     "zh": "状态",
     "en": "State",
     "aliases": [
-      "当前数据快照",
-      "控件所处阶段",
-      "界面记住的值"
+      "记住当前翻到第几页",
+      "记住现在选了啥",
+      "点完之后界面跟着变",
+      "页面记忆"
     ],
     "category": "code",
     "tags": [
       "界面",
       "记忆"
     ],
-    "scene": "问卷草稿从未修改进入待保存，再由服务端结果切换为已保存或保存失败。",
-    "plain": "状态是影响后续行为或渲染的当前数据，事件通过明确的更新规则改变它。",
-    "when": "保存、提交或撤销等操作会改变界面所处阶段时，应明确各状态与切换条件。",
-    "prompt": "列出问卷草稿的状态、触发事件和切换结果。将可从已有字段推导的值留在计算层，并验证保存失败后编辑内容仍可恢复。",
+    "scene": "看电子书翻到第 3 页再放大画面，因为程序记住了“当前页=3”这个状态，放大后依然稳稳停在第 3 页，不会弹回封面。",
+    "plain": "程序眼下记着什么，比如书翻到第几页、开关开没开。这些值会影响它接下来显示什么、怎么做。",
+    "when": "页面不是死板的静态画，需要根据用户的点击、输入或筛选实时变化并记住选择时。",
     "related": [
       "micro-interaction",
       "optimistic-ui"
@@ -2209,26 +2257,27 @@
       "source": "/assets/refs/state-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "状态是影响后续行为或渲染的当前数据，事件通过明确的更新规则改变它。"
   },
   {
     "slug": "minimal-repro",
     "zh": "最小可复现",
     "en": "Minimal Reproducible Example",
     "aliases": [
-      "最小复现样例",
-      "只留下触发条件",
-      "可独立运行的故障例子"
+      "用最少几行重现错误",
+      "把问题单独摘出来",
+      "怎么给别人提 Bug",
+      "精简报错代码"
     ],
     "category": "code",
     "tags": [
       "调试",
       "复现"
     ],
-    "scene": "输入框只在粘贴含换行的编号时反复失焦，把页面删到一个控件和一份固定输入后仍能复现。",
-    "plain": "最小可复现样例保留触发同一问题所需的最少代码、数据、步骤与环境条件。",
-    "when": "大型项目里偶发的缺陷需要跨团队定位时，把问题收敛成可重复运行的小样例。",
-    "prompt": "把输入框失焦问题缩减到一份独立示例，给出运行命令、版本、触发输入、预期与实测结果。删除每项依赖后重验同一个故障。",
+    "scene": "粘贴带换行的编号会让输入框失去选中状态。做个只放这一个输入框的小页面，把那段编号和操作步骤一起发给同事。",
+    "plain": "把大项目简化成一个小例子，只留能让同一个问题出现的代码、数据和步骤。别人拿去照做也能看到那个问题。",
+    "when": "整个项目太大别人打不开，或者 AI 看了一堆无关文件反而被带偏，想让问题秒被定位时。",
     "related": [
       "stack-trace",
       "edge-case"
@@ -2252,26 +2301,27 @@
       "source": "/assets/refs/minimal-repro-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "最小可复现样例保留触发同一问题所需的最少代码、数据、步骤与环境条件。"
   },
   {
     "slug": "edge-case",
     "zh": "边界情况",
     "en": "Edge Case",
     "aliases": [
-      "极限输入",
-      "临界条件",
-      "特殊输入分支"
+      "正好卡在上限上",
+      "什么都不填会怎样",
+      "极端输入测试",
+      "再多一点会不会崩"
     ],
     "category": "code",
     "tags": [
       "测试",
       "限制"
     ],
-    "scene": "预约截止时间精确到分钟，提交恰好发生在截止点时，需要明确是否接收。",
-    "plain": "边界情况发生在允许范围的端点、状态交界或常规假设失效的组合上。",
-    "when": "制定区间、配额或截止时间规则时，优先明确临界值两侧的预期。",
-    "prompt": "为预约截止规则测试截止前一毫秒、恰好截止和截止后一毫秒，并覆盖跨时区输入。逐项标注预期结果与拒绝原因。",
+    "scene": "储物柜规定最多订 4 小时，你专门测试 239 分钟、刚好 240 分钟、241 分钟和 0 分钟，确保每一种都不会算错钱或报错。",
+    "plain": "像查「最多能订 4 小时」：刚好 4 小时行不行？多 1 分钟呢？专门盯这些容易算错的地方，就是查边界情况。",
+    "when": "功能正常跑通后，上线前想提前堵住那些“万一用户乱填或刚好卡线”的坑时。",
     "related": [
       "minimal-repro"
     ],
@@ -2294,26 +2344,27 @@
       "source": "/assets/refs/edge-case-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "边界情况发生在允许范围的端点、状态交界或常规假设失效的组合上。"
   },
   {
     "slug": "mock-data",
     "zh": "模拟数据",
     "en": "Mock Data",
     "aliases": [
-      "可控的假样本",
-      "联调替用数据",
-      "造数样本"
+      "先放假数据跑通",
+      "编几条测试样例",
+      "后端没好前端先做",
+      "造假数据测试"
     ],
     "category": "code",
     "tags": [
       "样本",
       "测试"
     ],
-    "scene": "排队看板尚未接叫号服务，用固定种子生成零人排队、超长姓名和大批次等待数据。",
-    "plain": "模拟数据用受控样本替代真实数据，复现结构、分布和故障情形以便独立开发或验证。",
-    "when": "后端还未联通，或真实样本涉及隐私时，先用可重复生成的模拟数据跑通流程。",
-    "prompt": "用固定种子生成叫号记录，匹配真实接口的字段与可空性。提供空列表、换页及超长字段样本，使用虚构身份并列出覆盖情形。",
+    "scene": "还没拿到花店的真实库存表，先编 2 条假数据（玫瑰剩 10 枝、百合剩 0 枝），先把页面和“已售罄”标签做出来验收。",
+    "plain": "店铺还没录商品，就先编两三条假商品，让页面有东西可摆、有流程可试。",
+    "when": "后端接口还没写完，或者想测试“没货了、列表为空、名字超长”这类特殊画面时。",
     "related": [
       "api",
       "edge-case"
@@ -2337,26 +2388,27 @@
       "source": "/assets/refs/mock-data-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "模拟数据用受控样本替代真实数据，复现结构、分布和故障情形以便独立开发或验证。"
   },
   {
     "slug": "regression",
     "zh": "回归",
     "en": "Regression",
     "aliases": [
-      "旧行为复验",
-      "已好功能再次失效",
-      "变更后重跑旧用例"
+      "改完旧的功能坏了",
+      "以前明明能用",
+      "修一个 Bug 出俩新 Bug",
+      "老功能又出错"
     ],
     "category": "code",
     "tags": [
       "测试",
       "旧功能"
     ],
-    "scene": "修完筛选日期的问题后，发现导出的记录漏掉当天最后一小时。",
-    "plain": "回归指原本正确的行为因改动失效，回归测试用既定预期重新检验这些行为。",
-    "when": "修复涉及共享逻辑或既有接口时，应同时验证原故障与可能受影响的调用方。",
-    "prompt": "重跑已有筛选与导出用例，并为原缺陷补一条能在修复前失败的用例。记录受影响入口、比较基准与复验结果。",
+    "scene": "刚改完满减规则，结果发现以前“满 100 元包邮”的老订单突然被收了运费——这就是典型的回归问题。",
+    "plain": "原本能用的功能，这次一改反而坏了。比如修好了登录，却让退出按钮失灵。",
+    "when": "改了公共逻辑或老代码后，怕不小心误伤别处，把以前的功能再重测一遍时。",
     "related": [
       "edge-case",
       "revert"
@@ -2380,26 +2432,27 @@
       "source": "/assets/refs/regression-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "回归指原本正确的行为因改动失效，回归测试用既定预期重新检验这些行为。"
   },
   {
     "slug": "commit",
     "zh": "提交",
     "en": "Commit",
     "aliases": [
-      "提交记录",
-      "一次变更的版本快照",
-      "可追溯的修改节点"
+      "代码存个档",
+      "留个改动记录",
+      "保存一个版本",
+      "这次修改留档"
     ],
     "category": "code",
     "tags": [
       "版本",
       "记录"
     ],
-    "scene": "把报表时区修正和通用格式化分开，便于审阅者单独核验前者。",
-    "plain": "Git 提交记录一份目录树快照及父提交关系，并携带作者和变更说明。",
-    "when": "某个修改形成可独立解释和审阅的完整单元时，可提交并留下目的。",
-    "prompt": "检查暂存区只包含报表时区修正及对应验收，然后创建一条提交。说明旧行为、修正目的和验证结果，保持提交便于单独审阅。",
+    "scene": "审完一批词条并测通页面，把这批改动打包成一次提交，写上备注“新增 10 个动效词条”，以后翻历史一眼就懂。",
+    "plain": "在 Git 里给选中的改动存一份带备注的记录。以后能查到这次到底改了什么；存好还不等于发到网上。",
+    "when": "刚完成一个小功能或修完一个 Bug、测试通过了，想给进度打个干净的存档点时。",
     "related": [
       "revert"
     ],
@@ -2422,26 +2475,27 @@
       "source": "/assets/refs/commit-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "Git 提交记录一份目录树快照及父提交关系，并携带作者和变更说明。"
   },
   {
     "slug": "revert",
     "zh": "回滚",
     "en": "Rollback / Revert",
     "aliases": [
-      "恢复旧版",
-      "抵消某次提交",
-      "撤销已上线改动"
+      "撤销这次改动",
+      "退回上一版",
+      "上线翻车怎么还原",
+      "把改坏的撤回来"
     ],
     "category": "code",
     "tags": [
       "撤销",
       "版本"
     ],
-    "scene": "新版导出导致任务堆积，先将运行版本切回上一稳定版，再对共享分支准备反向提交。",
-    "plain": "回滚让运行版本回到已知可用状态，Git revert 则通过新增提交抵消既有提交引入的改动。",
-    "when": "已上线的行为造成故障，或共享分支需要撤销已合入变更时，根据影响层选择回滚方式。",
-    "prompt": "列出待恢复的版本与提交，检查数据迁移是否向后兼容。给出回退步骤和复验信号，对共享历史使用反向提交保留记录。",
+    "scene": "新版导出功能一上线就把服务器卡死了，赶紧先回滚回昨天那个稳定版，再用反向提交把有问题的改动安全撤掉。",
+    "plain": "新改动出了问题，把它造成的变化撤掉，让出问题的地方先恢复正常。",
+    "when": "刚发的新版本出大故障了，来不及慢慢修，得先把线上恢复正常保命时。",
     "related": [
       "commit",
       "regression"
@@ -2465,26 +2519,27 @@
       "source": "/assets/refs/revert-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "回滚让运行版本回到已知可用状态，Git revert 则通过新增提交抵消既有提交引入的改动。"
   },
   {
     "slug": "deploy",
     "zh": "部署",
     "en": "Deploy",
     "aliases": [
-      "把制品放到运行环境",
-      "切换运行版本",
-      "环境交付"
+      "把网页放到网上",
+      "让别人也能访问",
+      "上线发布",
+      "站点跑起来"
     ],
     "category": "code",
     "tags": [
       "运行环境",
       "交付"
     ],
-    "scene": "同一份带版本标识的制品先进入预发布，健康检查确认后再扩大到生产流量。",
-    "plain": "部署把经构建的制品与配置安装或切换到目标环境，并检查其实际运行状态。",
-    "when": "候选版本已经完成本地验证，需要在测试、预发布或生产环境运行时使用。",
-    "prompt": "部署指定版本的制品，记录目标环境、配置版本与健康检查。先对小比例流量验证错误率与关键业务路径，达不到门槛则切回已知版本。",
+    "scene": "展览导览页在自己笔记本上能打开了，现在要把它部署到云服务器，让展馆大屏和观众手机扫码都能访问。",
+    "plain": "把自己电脑上能跑的东西放到要用它的地方，让同事或用户能真的打开用。",
+    "when": "本地电脑上已经测得差不多了，准备正式交给大家打开体验或上线使用时。",
     "related": [
       "environment-variable"
     ],
@@ -2507,26 +2562,27 @@
       "source": "/assets/refs/deploy-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "部署把经构建的制品与配置安装或切换到目标环境，并检查其实际运行状态。"
   },
   {
     "slug": "optimistic-ui",
     "zh": "乐观更新",
     "en": "Optimistic UI",
     "aliases": [
-      "先显示操作结果",
-      "失败后撤销",
-      "界面先行反馈"
+      "点完立刻亮起来",
+      "先当作成功再核对",
+      "不转圈秒响应",
+      "失败了再改回去"
     ],
     "category": "code",
     "tags": [
       "反馈",
       "请求"
     ],
-    "scene": "公交收藏列表点星后立即显示已收藏，请求失败时恢复原标记并提示重试。",
-    "plain": "乐观更新先按请求会成功的预期更新界面，再用服务端结果确认或纠正显示。",
-    "when": "可逆操作的成功率高、等待会打断连续使用时，可在后台完成确认。",
-    "prompt": "让收藏状态点击即更新，保留事务对应的旧值与请求次序。失败时仅回退该请求；连续点击与响应乱序时以最新有效意图和服务端结果收敛。",
+    "scene": "刷视频时点小红心，红心零延迟立刻变红；如果正好进电梯没网，两秒后红心自动灰回去并弹个“网络开小差，请重试”。",
+    "plain": "一点收藏，星星先亮起来，不让你等网络。要是最后没存成功，再把星星变回去并提醒你。",
+    "when": "点赞、收藏、勾选待办这类成功率很高的小操作，不想每次点一下都弹出转圈圈打断手感时。",
     "related": [
       "state",
       "micro-interaction"
@@ -2550,26 +2606,27 @@
       "source": "/assets/refs/optimistic-ui-source.html",
       "fetched": "2026-12-06",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "乐观更新先按请求会成功的预期更新界面，再用服务端结果确认或纠正显示。"
   },
   {
     "slug": "mvp",
     "zh": "最小可行产品",
     "en": "MVP",
     "aliases": [
-      "先做够验证的一版",
-      "用最小版本测真实需求",
-      "只把核心任务先跑通"
+      "先做个极简版试水",
+      "最小版本验证需求",
+      "别一上来做太重",
+      "先跑通核心功能"
     ],
     "category": "product",
     "tags": [
       "产品验证",
       "首版"
     ],
-    "scene": "社区工具借用还没做排期系统，居民先在一张表上登记电钻并预约领取，由值班员手动确认。",
-    "plain": "为验证一个关键产品假设，只做出能让真实用户完成核心任务、并留下行为证据的最小版本。",
-    "when": "团队还不知道目标用户是否真的需要这项服务，核心价值可以先用一条短流程测试时。",
-    "prompt": "用一张表单和人工确认跑 7 天电钻借用试点，只收物品、时段和联系方式。记录去重申请、确认和实际领取，事先把「至少 8 位不同居民完成领取」定为进入下一轮的门槛。",
+    "scene": "想做社区工具借用小程序，先不写复杂排期系统，用一张在线表单加人工微信确认试跑一周，看真有多少邻居来借电钻。",
+    "plain": "先做个能办成最重要那件事的小版本，让真人试一试。有人确实需要，再做其他功能。",
+    "when": "有个新点子但拿不准大家到底需不需要，不想盲目砸钱砸时间闷头开发时。",
     "related": [
       "scope-creep"
     ],
@@ -2591,26 +2648,27 @@
       "licenseUrl": "https://buffer.com/resources/idea-to-paying-customers-in-7-weeks-how-we-did-it/",
       "source": "https://buffer.com/resources/idea-to-paying-customers-in-7-weeks-how-we-did-it/",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "为验证一个关键产品假设，只做出能让真实用户完成核心任务、并留下行为证据的最小版本。"
   },
   {
     "slug": "user-story",
     "zh": "用户故事",
     "en": "User Story",
     "aliases": [
-      "站在使用者那边说需求",
-      "写清谁想做什么和为什么",
-      "用用户的话交代目标"
+      "站在用户角度说需求",
+      "谁想干嘛为了啥",
+      "把需求讲清楚",
+      "这功能到底帮谁省事"
     ],
     "category": "product",
     "tags": [
       "需求",
       "使用者"
     ],
-    "scene": "夜班前台想在交班前看到还没退回的访客卡，接班同事好知道第二天该联系哪位访客。",
-    "plain": "用某类使用者的口吻写清他想做什么，以及做成后对他有什么价值。",
-    "when": "团队需要判断一个功能为什么值得做，同时想给实现方式留出讨论空间时。",
-    "prompt": "为前台交班写一条用户故事，明确角色为夜班前台，目标为交班时看到逾期未归还的访客卡，价值为让次日值班人能跟进。补一个实例，交班时有两张卡仍未归还，便于设计与值班员核对同一需求。",
+    "scene": "写成一句：“作为夜班前台，我想在交班前一眼看到还没退回的访客卡，这样接班同事明天才知道该联系谁。”",
+    "plain": "用使用者的话说清楚：「我是来借书的，想一眼看到什么时候该还，好提前安排。」",
+    "when": "大家七嘴八舌说“加个某某按钮”，但没人说清到底解决什么痛点，开工前想先对齐目标时。",
     "related": [
       "acceptance-criteria"
     ],
@@ -2633,26 +2691,27 @@
       "source": "https://www.atlassian.com/zh/agile/project-management/user-stories",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "用某类使用者的口吻写清他想做什么，以及做成后对他有什么价值。"
   },
   {
     "slug": "user-flow",
     "zh": "用户流程",
     "en": "User Flow",
     "aliases": [
-      "画出用户办事的路线",
-      "把每一步和岔路接起来",
-      "从入口画到结果"
+      "画用户操作路线",
+      "每一步和岔路怎么走",
+      "出错了跳去哪一页",
+      "从头到尾画流程图"
     ],
     "category": "product",
     "tags": [
       "流程",
       "分支"
     ],
-    "scene": "访客从短信打开园区停车申请，车牌有效就获取入场码，填错时返回原位修改，车位满了则可候补。",
-    "plain": "把用户从一个入口走到某个结果的动作和系统分支接起来，画出每个选择之后会去哪儿。",
-    "when": "一个任务跨越多个步骤，并且权限、库存或填写结果会把人引向不同路径时。",
-    "prompt": "画停车申请流程，从短信入口开始，接车牌填写、格式检查和车位查询。画出入场码和候补确认两个终点，给车牌错误分支画回编辑页的箭头。每条分支标明触发条件和下一步。",
+    "scene": "画自助洗衣机扫码流程：扫码后如果机器空闲就进选模式页；如果刚好被人抢先占了，就弹提示并引回重新选机器。",
+    "plain": "画出一个人从打开页面到把事办完，要点哪里、经过哪几步。中途输错、没货时，也画出往哪儿走。",
+    "when": "一个功能跨好几个页面、而且藏着各种“如果……就……”的分支，怕写漏某种情况时。",
     "related": [
       "wireframe"
     ],
@@ -2674,26 +2733,27 @@
       "licenseUrl": "https://www.nngroup.com/articles/ux-maps-glossary/#user_flow",
       "source": "https://www.nngroup.com/articles/ux-maps-glossary/#user_flow",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "把用户从一个入口走到某个结果的动作和系统分支接起来，画出每个选择之后会去哪儿。"
   },
   {
     "slug": "acceptance-criteria",
     "zh": "验收标准",
     "en": "Acceptance Criteria",
     "aliases": [
-      "提前写清怎样算通过",
-      "把做完的条件写成可核对项",
-      "交付时按条件逐条验"
+      "怎样才算做完了",
+      "合格检查清单",
+      "交付怎么验收",
+      "提前定好标准不扯皮"
     ],
     "category": "product",
     "tags": [
       "需求",
       "测试"
     ],
-    "scene": "借阅系统的续期功能交付前，馆员用一笔已被预约的借阅记录确认到期日不会被延长。",
-    "plain": "约定功能要满足哪些可以检查的条件，让交付双方能据此判断是否通过。",
-    "when": "需求将进入实现或测试，边界值、失败提示或状态保存规则有必要提前约定时。",
-    "prompt": "用「给定／当／则」写续期的三个验收用例。无预约时从原到期日延长 7 天。有预约时提示「已有读者预约」，日期不变。请求失败时提示重试，日期不变。每个用例都核对刷新后的实际到期日。",
+    "scene": "活动限报 20 人，验收标准提前写死：剩最后 1 个名额时两人同时点报名，只能 1 人成功、另 1 人看到“名额已满”，总人数绝不超过 20。",
+    "plain": "开工前先说好哪几件事做到才算交差，最好都能实际试。比如只剩一个名额，两人同时报，也只能成功一个。",
+    "when": "把需求交给开发或 AI 动手之前，提前把成功、失败、满员等各种情况的预期结果钉死时。",
     "related": [
       "user-story"
     ],
@@ -2715,26 +2775,27 @@
       "licenseUrl": "https://www.atlassian.com/zh/work-management/project-management/acceptance-criteria",
       "source": "https://www.atlassian.com/zh/work-management/project-management/acceptance-criteria",
       "fetched": "2026-12-07"
-    }
+    },
+    "definition": "约定功能要满足哪些可以检查的条件，让交付双方能据此判断是否通过。"
   },
   {
     "slug": "progressive-disclosure",
     "zh": "渐进式披露",
     "en": "Progressive Disclosure",
     "aliases": [
-      "先露常用的再展开细节",
-      "高级选项需要时再打开",
-      "让信息一层层出来"
+      "把高级选项收起来",
+      "别一屏塞太多按钮",
+      "先少后多点开看详情",
+      "界面太复杂怎么简化"
     ],
     "category": "product",
     "tags": [
       "交互",
       "信息层级"
     ],
-    "scene": "票据导出页先露出日期和文件格式，只有财务同事需要指定分隔符时才打开高级选项。",
-    "plain": "先把最常用的信息和操作摆出来，更多选项等用户有需要时再展开。",
-    "when": "一个界面要兼顾日常操作和少量高级设置，先做常见任务不需要了解那些设置时。",
-    "prompt": "导出页默认显示日期、格式和导出按钮。选 CSV 后提供可用键盘聚焦的「高级选项」，展开才显示分隔符与编码。验证默认两步能导出标准文件，展开或收起都保留已选日期。",
+    "scene": "设手机闹钟时，默认只露出“时间”和“保存”，至于渐响时长、贪睡间隔这些细节，全折在“更多设置”里按需展开。",
+    "plain": "先给你看最常用的几项。像设闹钟先选时间，想改贪睡间隔，再点开「更多设置」。",
+    "when": "功能又多又专业，既不想吓跑新手，又不能删掉老手要用的高级参数时。",
     "related": [
       "visual-hierarchy"
     ],
@@ -2757,26 +2818,27 @@
       "source": "https://design-system.service.gov.uk/components/details/",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "先把最常用的信息和操作摆出来，更多选项等用户有需要时再展开。"
   },
   {
     "slug": "scope-creep",
     "zh": "范围蔓延",
     "en": "Scope Creep",
     "aliases": [
-      "任务越做越多工期照旧",
-      "交付边界被一点点推大",
-      "顺手加的活越积越多"
+      "需求越加越多",
+      "顺手加功能没完没了",
+      "活越做越大工期不加",
+      "需求失控"
     ],
     "category": "product",
     "tags": [
       "需求",
       "进度"
     ],
-    "scene": "展会签到页原先只接二维码签到，随后又加胸牌、补打记录和参展商统计，上线日期仍按最早估算。",
-    "plain": "项目进行中，小需求一项项进入交付范围，工期、预算或取舍却没有同步重谈。",
-    "when": "排期已经按某个范围承诺，而新增事项反复被当成顺手改动塞入当前版本时。",
-    "prompt": "以冻结的签到版本为基准，把胸牌、补打、统计逐项登记，列出增加的人日和受影响验收项。给每项记录「移到下一版」「换出已有项」或「推迟本版上线」的决定，核对新清单与新排期逐项对应。",
+    "scene": "说好这周五前只做个“宠物寄养登记表”，中途又顺手塞进了员工排班和财务记账，交付日却还是这周五——赶紧砍掉或延后。",
+    "plain": "说好只做报名表，后来又陆续加上排班和记账，交付日却没重新谈。活就这么一点点越做越大。",
+    "when": "每次有人说“顺便再加个小改动”时，拉响警报，回去对照最初约定做取舍（加时间、加人，或挪到下一版）。",
     "related": [
       "mvp"
     ],
@@ -2799,26 +2861,27 @@
       "source": "https://support.atlassian.com/jira-software-cloud/docs/what-is-the-burnup-report/",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "项目进行中，小需求一项项进入交付范围，工期、预算或取舍却没有同步重谈。"
   },
   {
     "slug": "dogfooding",
     "zh": "狗食测试",
     "en": "Dogfooding",
     "aliases": [
-      "自己团队先天天用",
-      "把自家产品用进日常工作",
-      "用真实内部任务找毛病"
+      "自己先用自家产品",
+      "团队亲自踩坑试用",
+      "内部先天天用",
+      "吃自己的狗粮"
     ],
     "category": "product",
     "tags": [
       "测试",
       "反馈"
     ],
-    "scene": "工单团队用自己开发的排班交接工具接管一周夜班，每早记录哪些事项仍要靠单独发消息确认。",
-    "plain": "让做产品的团队在日常工作中亲自用自己的产品，把真实任务里遇到的麻烦带回改进。",
-    "when": "团队能在内部复现真实用户的工作和约束，并能持续记录使用过程中的问题时。",
-    "prompt": "让支持团队连续 5 个工作日用新工具完成夜班交接，沿用普通值班账号。每次记录交接耗时、遗漏和额外消息确认次数。周末按复现步骤汇总问题，并用修复前后的同类交接记录复测。",
+    "scene": "团队做了个会议纪要工具，规定以后自己开周会不许用别的软件、必须用它记，每次被迫想切回旧软件的瞬间，就是最该修的痛点。",
+    "plain": "做工具的人先拿自己的工具干真活。哪一步最别扭，自己用几天就容易碰到。",
+    "when": "产品自己团队也用得上，想在交给外部用户挨骂之前，靠真实高频使用把卡点全揪出来时。",
     "related": [
       "mvp",
       "acceptance-criteria"
@@ -2846,26 +2909,27 @@
       "source": "https://github.blog/engineering/architecture-optimization/how-were-using-projects-to-build-projects/",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "让做产品的团队在日常工作中亲自用自己的产品，把真实任务里遇到的麻烦带回改进。"
   },
   {
     "slug": "context-engineering",
     "zh": "上下文工程",
     "en": "Context Engineering",
     "aliases": [
-      "准备模型所需材料",
-      "筛选任务上下文",
-      "整理证据输入"
+      "该给 AI 看什么资料",
+      "别往对话里塞太多",
+      "喂对信息减少胡说",
+      "整理 AI 背景资料"
     ],
     "category": "ai",
     "tags": [
       "协作",
       "提示"
     ],
-    "scene": "库存助手先拿到用户可见的仓库、缺货明细和统计口径，再按需要查单条记录。",
-    "plain": "上下文工程为模型选择、压缩和组织指令、事实及工具结果，使每次调用拿到完成当前任务所需的材料。",
-    "when": "模型需要综合多份资料、权限边界和历史状态时，用结构化上下文减少混淆。",
-    "prompt": "为库存问答定义输入分区，分别放任务规则、可见范围、检索证据与输出约束。每条证据保留出处，冲突时标注差异和后续核验点。",
+    "scene": "让 AI 写退票回复，别把整本包含过期政策的客服手册全贴进去，只给它“这一笔订单信息 + 现行退款规则”，回答立马准得多。",
+    "plain": "像给人交接活一样，把这一步要用的规则、资料和前情先挑出来，让 AI 需要时找得到，不用翻一堆无关文件。",
+    "when": "手里资料又多又有新旧版本，直接全扔给 AI 它老抓错重点或用过期规则时。",
     "related": [
       "context-window",
       "project-instructions"
@@ -2889,26 +2953,27 @@
       "source": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "上下文工程为模型选择、压缩和组织指令、事实及工具结果，使每次调用拿到完成当前任务所需的材料。"
   },
   {
     "slug": "system-prompt",
     "zh": "系统提示词",
     "en": "System Prompt",
     "aliases": [
-      "宿主预置规则",
-      "全局运行指令",
-      "模型角色和边界"
+      "给 AI 定规矩",
+      "人设和岗位说明",
+      "固定回答口径",
+      "全局设定"
     ],
     "category": "ai",
     "tags": [
       "协作",
       "提示"
     ],
-    "scene": "图书馆问答助手需始终区分馆藏状态和预约状态，并只引用读者可看的记录。",
-    "plain": "系统提示词由宿主设置，规定模型在后续任务中所遵守的角色、边界和响应约束。",
-    "when": "多个用户共用同一助手且需要一致的响应格式、工具边界或拒答方式时使用。",
-    "prompt": "为馆藏问答编写宿主层规则，明确目标、工具权限、引用及信息不足时的处理。用正常咨询、越权要求和证据缺失三个例子验收。",
+    "scene": "做个博物馆导览助手，在系统提示词里写死：面向小学生、每次只讲一件展品、遇到专业词用日常话解释、不知道年代就直接承认不知道。",
+    "plain": "在用户提问之前，先给 AI 一份做事说明：它是什么角色，要遵守哪些规则，回答时该怎么做。",
+    "when": "要做一个反复帮不同人干同一类活的助手，不想每次新开对话都重新嘱咐一遍要求时。",
     "related": [
       "few-shot-examples"
     ],
@@ -2931,26 +2996,27 @@
       "source": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices#give-claude-a-role",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "系统提示词由宿主设置，规定模型在后续任务中所遵守的角色、边界和响应约束。"
   },
   {
     "slug": "few-shot-examples",
     "zh": "少样本示例",
     "en": "Few-shot Examples",
     "aliases": [
-      "给几个标准样例",
-      "照示例归类",
-      "用少量对照示范"
+      "给几个例子打样",
+      "照着例子答",
+      "先示范几遍再让 AI 做",
+      "按我的风格来"
     ],
     "category": "ai",
     "tags": [
       "协作",
       "提示"
     ],
-    "scene": "售后意图分类需要区分催物流与要求退款，用近似表述但不同标签的样本讲清边界。",
-    "plain": "少样本示例用少量输入和理想输出演示任务规则，帮助模型辨别类别或保持格式。",
-    "when": "文字规则难以表达边界，但团队能给出几个代表性样本时使用。",
-    "prompt": "为意图分类编写几组输入与期望输出，覆盖常见类别及易混类别。保留独立测试集，使用与示例一致的标签表和输出结构。",
+    "scene": "让 AI 分失物：先给它看围巾归衣物、充电宝归数码、钥匙归杂物，再请它照这个分法给耳机归类。",
+    "plain": "先给 AI 看几个「遇到这种输入，就这样回答」的例子。再给它一个新题，让它照着刚才的样子做。",
+    "when": "分类标准、文风或输出格式用文字很难解释清楚，但随手就能举出几个现成好例子时。",
     "related": [
       "system-prompt"
     ],
@@ -2973,26 +3039,27 @@
       "source": "https://developers.openai.com/api/docs/guides/prompt-engineering",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "少样本示例用少量输入和理想输出演示任务规则，帮助模型辨别类别或保持格式。"
   },
   {
     "slug": "structured-output",
     "zh": "结构化输出",
     "en": "Structured Output",
     "aliases": [
-      "按字段返回",
-      "机器可读取的结果",
-      "按模式生成"
+      "按规定栏目填结果",
+      "固定返回格式",
+      "让程序直接接着读",
+      "别写废话只给JSON"
     ],
     "category": "ai",
     "tags": [
       "协作",
       "执行"
     ],
-    "scene": "会议记录转任务清单，每条记录都必须含负责人、事项和可空截止日期。",
-    "plain": "结构化输出要求结果符合预先定义的数据模式，使程序能验证字段及其类型后再处理。",
-    "when": "模型结果将直接送入程序、表单或报表时，可先规定结构与缺失处理。",
-    "prompt": "定义任务清单的 JSON Schema，规定必填字段、日期格式与无日期时的 null。使用模式约束和应用端校验，失败时仅重试可修复项。",
+    "scene": "让 AI 读快递单自动入库，规定它只能返回“单号、件数（纯数字）、收货城市”三个固定字段，再也不会一会儿写“3 件”一会儿写“一共三个箱子”。",
+    "plain": "让 AI 按固定栏目交答案，比如「日期」「金额」各放各的，方便程序直接取，不用从一段话里找。",
+    "when": "AI 的回答不是给人看，而是要自动存进表格、数据库或交给下一段代码处理时。",
     "related": [
       "api"
     ],
@@ -3015,26 +3082,27 @@
       "source": "https://developers.openai.com/api/docs/guides/structured-outputs",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "结构化输出要求结果符合预先定义的数据模式，使程序能验证字段及其类型后再处理。"
   },
   {
     "slug": "hallucination",
     "zh": "幻觉",
     "en": "Hallucination",
     "aliases": [
-      "看似合理的编造",
-      "没有证据却说得肯定",
-      "凭空补出的细节"
+      "AI 一本正经胡说八道",
+      "编了个假出处",
+      "查不到的引文",
+      "说得像真的其实是编的"
     ],
     "category": "ai",
     "tags": [
       "事实",
       "核对"
     ],
-    "scene": "整理项目周报时，助手捏造了一条会议决定，原纪要只写着议题待讨论。",
-    "plain": "幻觉指模型生成无法由可靠证据支持、甚至与已知事实冲突的内容。",
-    "when": "涉及引文、数值或事实归因时，按证据逐项核验可降低误导。",
-    "prompt": "从周报草稿提取可核验的事实断言，逐条关联原始记录。没有出处的条目明确标为待确认，禁止把猜测写成已发生事件。",
+    "scene": "印读书会海报前，按 AI 给的书名和页码去翻原书，结果那一页根本没这句话——这就是 AI 出现了幻觉。",
+    "plain": "AI 说出听起来像真的内容，却没有可靠依据。比如给你一个写得很具体、实际上找不到的书页码。",
+    "when": "涉及引文、数据、法律条文、人名日期等“错了会出事”的内容时，必须核对原件，并明确告诉 AI 不知道就直说。",
     "related": [
       "context-engineering",
       "pre-mortem"
@@ -3058,26 +3126,27 @@
       "source": "https://arxiv.org/pdf/2509.04664#page=2",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "幻觉指模型生成无法由可靠证据支持、甚至与已知事实冲突的内容。"
   },
   {
     "slug": "agent",
     "zh": "智能体",
     "en": "Agent",
     "aliases": [
-      "能调用工具并持续推进的助手",
-      "可执行多步任务的程序",
-      "按反馈继续做事的助手"
+      "让 AI 自己动手干活",
+      "会自己用工具的助手",
+      "给目标它自己跑完",
+      "多步自动执行"
     ],
     "category": "ai",
     "tags": [
       "协作",
       "执行"
     ],
-    "scene": "房间排期助手先查空闲时段，再按人数筛选候选房间，遇到冲突则返回备选。",
-    "plain": "智能体围绕目标选择步骤，调用工具观察结果，再依据反馈决定是否继续、重试或停止。",
-    "when": "结果需要多次查询和核验，后续步骤取决于前一步返回时，适合使用智能体。",
-    "prompt": "设计只读的排期助手，定义可用工具、每步输入输出、停止条件和失败退路。保留可审核的执行记录，并在信息不足时呈现备选结果。",
+    "scene": "让它整理字幕文件夹，它自己去读目录、比对内容查重，遇到同名但内容不一样的就停下来问你，最后给你理出一份干净清单。",
+    "plain": "给 AI 一个目标，它能挑步骤、用工具，做完一步看结果，再决定接着做、重来还是停下问你。",
+    "when": "任务不是一问一答能搞定，而是要查完一步看结果、再决定下一步怎么走时。",
     "related": [
       "mcp",
       "skill"
@@ -3101,26 +3170,27 @@
       "source": "https://www.anthropic.com/research/building-effective-agents",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "智能体围绕目标选择步骤，调用工具观察结果，再依据反馈决定是否继续、重试或停止。"
   },
   {
     "slug": "skill",
     "zh": "Skill",
     "en": "Skill",
     "aliases": [
-      "可重复使用的操作说明",
-      "按需加载的任务能力",
-      "带范例的工作流程"
+      "把常用流程存成技能包",
+      "可复用的工作套路",
+      "让 AI 记住固定做法",
+      "一键复用SOP"
     ],
     "category": "ai",
     "tags": [
       "流程",
       "复用"
     ],
-    "scene": "值班人员每周整理告警概览，通过同一技能读取清单模板和严重度规则。",
-    "plain": "Skill 将一类任务的触发条件、操作规范和所需资源封装起来，供宿主按需加载。",
-    "when": "团队反复执行有固定口径的工作，并希望不同会话得到一致结果时使用。",
-    "prompt": "编写告警周报技能，说明触发情形、数据入口、分类口径和缺失数据的处理。附一份最小样例和验收清单，核对相关任务能正确加载该技能。",
+    "scene": "每周都要给新菜单查过敏原，把检查顺序、配料核对规则和缺失标记法打包成一个 Skill，以后扔给它新菜单直接照章办事。",
+    "plain": "把经常用的步骤、注意事项和模板收成一份操作卡。AI 碰到这类活时，可以取出来照着做。",
+    "when": "每周或每天都要反复让 AI 干同一件有固定步骤的活，不想每次重新复制粘贴一大段要求时。",
     "related": [
       "agent",
       "project-instructions"
@@ -3144,26 +3214,27 @@
       "source": "https://agentskills.io/home",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "Skill 将一类任务的触发条件、操作规范和所需资源封装起来，供宿主按需加载。"
   },
   {
     "slug": "mcp",
     "zh": "MCP",
     "en": "Model Context Protocol",
     "aliases": [
-      "模型工具连接标准",
-      "工具和资源的通用协议",
-      "客户端到能力服务的接口"
+      "AI 怎么接外部工具",
+      "连接本地文件和数据库",
+      "AI 通用插件接口",
+      "给 AI 插外设"
     ],
     "category": "ai",
     "tags": [
       "工具",
       "连接"
     ],
-    "scene": "本地术语服务发布关键词匹配工具与图鉴页面资源，由支持 MCP 的宿主按需读取。",
-    "plain": "MCP 定义客户端与服务之间发现和调用工具、读取资源等能力的交互规范。",
-    "when": "同一检索或知识库希望供多个智能助手调用时，可通过 MCP 暴露共享能力。",
-    "prompt": "为本地词库提供只读搜索 MCP 工具，描述参数、返回结构及无命中情况。通过标准输入输出完成握手、列工具和实际查词的验证。",
+    "scene": "给门店排班表做一个只读查询工具。支持这套接法、也拿到了权限的助手，可以用它查哪些班次还空着。",
+    "plain": "像给 AI 助手和外部工具约定同一种插口。两边都支持，就不用为每一对助手和工具各写一套接法。",
+    "when": "想让不同的 AI 助手共用一套资料查询工具，不想为每个助手重新写接法时。",
     "related": [
       "agent",
       "api"
@@ -3187,26 +3258,27 @@
       "source": "https://modelcontextprotocol.io/docs/learn/architecture",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "MCP 定义客户端与服务之间发现和调用工具、读取资源等能力的交互规范。"
   },
   {
     "slug": "plan-mode",
     "zh": "计划模式",
     "en": "Plan Mode",
     "aliases": [
-      "先拟执行步骤",
-      "只做方案梳理",
-      "动手前的计划阶段"
+      "先给方案别直接改",
+      "批准后再动手",
+      "先出计划再执行",
+      "怕 AI 乱改文件"
     ],
     "category": "ai",
     "tags": [
       "协作",
       "执行"
     ],
-    "scene": "统一预订入口前梳理旧接口、迁移窗口和兼容规则，等边界明确后才排执行顺序。",
-    "plain": "计划模式将现状检查、方案比较和验收设计置于实施之前，便于在产生变更前确认范围。",
-    "when": "改动牵涉迁移或多团队接口，关键决策需要先确认时可进入计划模式。",
-    "prompt": "为统一预订入口提出分阶段方案，列出依赖、数据兼容、验证点和回退条件。标记必须由负责人决定的取舍及其影响。",
+    "scene": "整理家里几万张照片库，先让 AI 进计划模式只看不动：列出哪些重名、打算怎么挪、怎么防丢，你确认没毛病再让它真移动文件。",
+    "plain": "先让 AI 看现状，说清打算改哪儿、怎么试，再决定要不要正式动手。",
+    "when": "改动牵扯一堆文件、或者一旦改坏返工成本特别高，心里不踏实想先审方案时。",
     "related": [
       "project-instructions"
     ],
@@ -3229,26 +3301,27 @@
       "source": "https://code.claude.com/docs/en/permission-modes",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "计划模式将现状检查、方案比较和验收设计置于实施之前，便于在产生变更前确认范围。"
   },
   {
     "slug": "project-instructions",
     "zh": "项目说明文件",
     "en": "AGENTS.md / CLAUDE.md",
     "aliases": [
-      "仓库内执行约定",
-      "项目协作说明",
-      "目录级工作规则"
+      "项目开工必读",
+      "让新对话也记得规矩",
+      "仓库工作说明书",
+      "AI 长期项目守则"
     ],
     "category": "ai",
     "tags": [
       "协作",
       "执行"
     ],
-    "scene": "仓库根目录规定共用测试命令，数据迁移子目录另记运行顺序与复核要求。",
-    "plain": "项目说明文件记录仓库或目录下的构建、编辑和验收约定，生效范围由对应宿主决定。",
-    "when": "多代理经常误用命令或修改受保护目录时，将需要反复遵守的约定纳入项目说明。",
-    "prompt": "为仓库补一份简短项目说明，列出实际入口、必跑检查、禁止直接编辑的生成文件和适用目录。核对宿主对规则发现和优先级的约定。",
+    "scene": "做菜谱网站时，把怎么启动、怎么检查、哪些文件别碰写进项目说明。下次换人或换 AI 接手，先让它看这份说明。",
+    "plain": "放在项目里的「开工说明」：怎么启动、怎么检查、有什么别碰，接手的人或 AI 都可以照着看。",
+    "when": "一个项目要分好几天、开几十个对话持续做，或者多人一起协作，不想每次新对话都重讲一遍项目规矩时。",
     "related": [
       "skill"
     ],
@@ -3275,26 +3348,27 @@
       "source": "https://agents.md/",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "项目说明文件记录仓库或目录下的构建、编辑和验收约定，生效范围由对应宿主决定。"
   },
   {
     "slug": "pre-mortem",
     "zh": "事前验尸",
     "en": "Pre-mortem",
     "aliases": [
-      "先假设失败再倒推",
-      "上线前找失败原因",
-      "事前风险复盘"
+      "提前想怎么会翻车",
+      "倒推失败原因",
+      "开工前先找隐患",
+      "提前避坑复盘"
     ],
     "category": "ai",
     "tags": [
       "风险",
       "计划"
     ],
-    "scene": "假设预约入口迁移后一周投诉暴增，团队回推旧链接失效、时区错误和操作指引缺失等原因。",
-    "plain": "事前验尸让团队假定方案已经失败，从结果倒推可能的原因、预警信号和缓解动作。",
-    "when": "计划看似可行但风险集中在跨团队依赖时，先独立畅想失败再合并判断。",
-    "prompt": "假设预约迁移上线一周后失败，独立列出原因，再按影响与可检测性排序。为前三项指定预警信号、责任人与上线前验证动作。",
+    "scene": "周六办露天电影放映前做一次事前验尸：假设最后没放完，倒推出“没带备用电源、片源格式不兼容、突然下雨”三个隐患，提前全备好方案。",
+    "plain": "还没开工，先假装事情已经搞砸了，然后问「最可能是哪里出事？」现在就能先防一手。",
+    "when": "计划看起来顺风顺水，但总怕上线后出意外、或者牵扯多个环节怕掉链子时。",
     "related": [
       "plan-mode"
     ],
@@ -3325,26 +3399,27 @@
       "source": "https://www.atlassian.com/team-playbook/plays/pre-mortem",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "事前验尸让团队假定方案已经失败，从结果倒推可能的原因、预警信号和缓解动作。"
   },
   {
     "slug": "grid-grounding",
     "zh": "网格定位",
     "en": "Grid Grounding",
     "aliases": [
-      "给画面划格定位",
-      "用行列说清位置",
-      "按网格标照片区域"
+      "数格子指位置",
+      "按格号找东西",
+      "修图老圈错地方",
+      "不用猜坐标定位"
     ],
     "category": "ai",
     "tags": [
       "定位",
       "画面"
     ],
-    "scene": "展陈照片里摆着四盏相似台灯，把画面分格后用行列和边框定位右侧那一盏。",
-    "plain": "网格定位在图像上定义行列或归一化坐标，将含糊的方位描述对应到可指认的区域。",
-    "when": "视觉任务里有多个相似物体，需要稳定指明某一处位置时使用。",
-    "prompt": "以左上角为原点，将图片划成 4×4 网格，标记目标涉及的行列与归一化边框。目标跨格时列出覆盖格，识别不确定时说明依据。",
+    "scene": "让 AI“给右眼补点光”，它老圈到帽檐上；给图铺上 6×6 网格编号，让它先报出右眼瞳孔在几行几列，核对准了再修。",
+    "plain": "给图盖一张带行列号的棋盘。想改小地方，就说第几行第几列，少猜一次「再往右一点是哪儿」。",
+    "when": "图片里相似的东西很多、或者要修的细节很小，直接说“左上角那个”AI 总定位偏掉时。",
     "related": [
       "ablation",
       "hallucination"
@@ -3368,6 +3443,7 @@
       "source": "/assets/refs/grid-grounding-source.html",
       "fetched": "2026-12-07",
       "layout": "intrinsic"
-    }
+    },
+    "definition": "网格定位在图像上定义行列或归一化坐标，将含糊的方位描述对应到可指认的区域。"
   }
 ]
